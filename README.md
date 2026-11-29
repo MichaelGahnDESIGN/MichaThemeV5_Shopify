@@ -99,6 +99,40 @@ Der Node-Code in `michatheme-v5-app/src/` ist der alte Weg mit eigenem Server un
 - Die Pro-Funktionen sind nicht Teil dieses Repos. Dieses Repo enthält nur die kostenlosen Funktionen.
 - Das Theme und die App sind noch in keinem echten Shop und in keinem Entwicklungs-Shop getestet. Theme Check und die Prüfung der Plattform finden nur Fehler im Code, nicht im Aussehen oder im Ablauf.
 
+<!-- MGD-RELATED:START -->
+## Skill-Empfehlungen
+
+## Verwandte MGD Projekte
+
+<details><summary>Alle MGD-Skills und Werkzeuge anzeigen</summary>
+
+| Projekt | Befehl | Wofür |
+|---|---|---|
+| [MGD_Todo_SKILL](https://github.com/MichaelGahnDESIGN/MGD_Todo_SKILL) | `/todo` | Aufgabenliste in einer HTML-Datei, dazu /board, /wissen, /fragenkatalog, /prozesse |
+| [MGD_DEV_SKILL](https://github.com/MichaelGahnDESIGN/MGD_DEV_SKILL) | `/dev` | Release, Sync, Backup, Cleanup, Tests und Wissensdokumentation |
+| [MGD_Autopilot_SKILL](https://github.com/MichaelGahnDESIGN/MGD_Autopilot_SKILL) | `/autopilot` | Projektziele sicher unbeaufsichtigt abarbeiten |
+| [MGD_Backup_SKILL](https://github.com/MichaelGahnDESIGN/MGD_Backup_SKILL) | `/backup` | Backups lokal, NAS und Cloud mit Prüfsummen |
+| [MGD_AI-Thread](https://github.com/MichaelGahnDESIGN/MGD_AI-Thread) | `/thread` | Ehrliche Übergabe, bevor das Kontextfenster voll ist |
+| [MGD_ProjectClean_SKILL](https://github.com/MichaelGahnDESIGN/MGD_ProjectClean_SKILL) | `/projectclean` | Abschluss und Aufräumen: Version, Tests, Commit, Doku, Backup |
+| [MGD_Living-Documentation](https://github.com/MichaelGahnDESIGN/MGD_Living-Documentation) | `/doku` | Lebendige Dokumentation: keine Entscheidung geht verloren |
+| [MGD_BugReport_SKILL](https://github.com/MichaelGahnDESIGN/MGD_BugReport_SKILL) | `/bugreport` | Handbuch für Bug-Reports, Feedback und QA in Apps |
+| [MGD_AI-PlayTest_SKILL](https://github.com/MichaelGahnDESIGN/MGD_AI-PlayTest_SKILL) | `/playtest` | Test aus Nutzerperspektive für KI-gebaute Funktionen |
+| [MGD_AI-Testaccount_SKILL](https://github.com/MichaelGahnDESIGN/MGD_AI-Testaccount_SKILL) | `/testaccount` | Testkonten per Plus-Adresse mit klaren Sicherheitsregeln |
+| [MGD_Software-Updater_SKILL](https://github.com/MichaelGahnDESIGN/MGD_Software-Updater_SKILL) | `/software-updater` | Update-Systeme planen und umsetzen |
+| [MGD_Divi5-Dev_SKILL](https://github.com/MichaelGahnDESIGN/MGD_Divi5-Dev_SKILL) | `/divi` | WordPress und Divi 5: Animationen, Plugins, Child-Themes |
+| [MGD_JTL-OPC_SKILL](https://github.com/MichaelGahnDESIGN/MGD_JTL-OPC_SKILL) | `/jtl-opc` | JTL-Shop-5-Seiten im OnPage Composer automatisch befüllen |
+| [MGD-SEO](https://github.com/MichaelGahnDESIGN/MGD-SEO) | `/seo` | SEO-Skill mit lokalem Prüfkern |
+| [MGD-Motion-Graphics-Video-Skill](https://github.com/MichaelGahnDESIGN/MGD-Motion-Graphics-Video-Skill) | `/mgd-video` | Reels, YouTube, Werbefilme und Animationen |
+| [MGD-Foundry-VTT_Skill](https://github.com/MichaelGahnDESIGN/MGD-Foundry-VTT_Skill) | `/vttl-notizbuch` | Foundry VTT und D&D-Notizbücher |
+| [MGD_AI-Basic-Projektordner_TOOL](https://github.com/MichaelGahnDESIGN/MGD_AI-Basic-Projektordner_TOOL) | `Vorlage` | Projektordner für ChatGPT Codex, Cowork und Claude Code |
+| [MGD_Docker_Projektbuilder](https://github.com/MichaelGahnDESIGN/MGD_Docker_Projektbuilder) | `Generator` | Docker-Plattform-Gerüste aus sechs Fragen |
+| [MGD_Claude-Codex_MCP](https://github.com/MichaelGahnDESIGN/MGD_Claude-Codex_MCP) | `MCP` | Lokales MCP für Aufgaben, Chat und Übergaben zwischen KI-Agenten |
+
+</details>
+
+Mit `/skill-update` (im Todo-Skill) holst du alle lokal installierten MGD-Skills auf den neuesten Stand.
+<!-- MGD-RELATED:END -->
+
 ## Lizenzcode und Updates bei Shopify
 
 Kurz: Bei Shopify gibt es im Theme **keinen Lizenzcode** und **keinen eigenen Update-Knopf**. Das ist Absicht.
@@ -115,16 +149,6 @@ So bringst du eine neue Version in deinen Shop (Schritt für Schritt):
 5. Das neue Theme erscheint als **unveröffentlicht**. Dein laufendes Theme bleibt unverändert.
 6. Schau dir das neue Theme in der Vorschau an. Übernimm bei Bedarf deine Einstellungen.
 7. Erst wenn alles passt: **Veröffentlichen** klicken. Geht etwas schief, veröffentlichst du einfach wieder das alte Theme.
-
-## Lizenz
-
-Kurz und einfach:
-
-- Das Theme gehört Michael Gahn DESIGN. Es gilt: **Alle Rechte vorbehalten** (siehe Datei `LICENSE`). Das heißt vereinfacht: Wer das Theme nutzen, weitergeben oder verändern will, braucht dafür die Erlaubnis von Michael Gahn DESIGN. Wie diese Erlaubnis genau aussieht, ist noch nicht festgelegt. Es ist keine Open-Source-Lizenz. So steht es auch in `theme/layout/theme.liquid` und so ist es bei den anderen MichaThemeV5-Themes.
-- Die Schriften im Theme stehen unter der SIL Open Font License 1.1. Die Texte stehen in `theme/snippets/mt-font-licenses.liquid`.
-- Fremder Code behält seine eigene Lizenz.
-
-Das ist keine Rechtsberatung; die Lizenzfrage wird noch rechtlich geprüft.
 
 ## Demo-Artikel importieren und entfernen (ab Version 2.1.1)
 
@@ -158,3 +182,51 @@ Die eingebettete Startansicht `/` lädt App Bridge ausschließlich für den Shop
 Für die eingebettete Ansicht muss die App-Umgebung `SHOPIFY_API_KEY` mit der öffentlichen Client-ID der Shopify-App enthalten. Der Wert wird nur für die App-Bridge-Initialisierung in das HTML eingesetzt; `SHOPIFY_API_SECRET` bleibt ausschließlich serverseitig und darf nie in die Seite, die Theme-Assets oder das Repository gelangen.
 
 ✅ Adapter, Session-Grenze und eingebettete Kartenansicht sind lokal getestet. ☑️ Für eine echte Ende-zu-Ende-Abnahme fehlen weiterhin zentral gepflegte Shopify-Einträge und eine Shopify-Entwicklungsinstallation. Der öffentliche Feed lieferte am 08.11.2026 bei einem lesenden Abruf `{"error":"Not found"}`; vor der Abnahme muss die erwartete Feed-Route wieder ein valides Shopify-Schema liefern. Die konkrete Restarbeit steht in [`docs/TODO.html`](docs/TODO.html).
+
+Alle MGD-Plugins für WordPress, Shopware, JTL und Shopify findest du im Katalog: [theme.michael-gahn.de/plugins](https://theme.michael-gahn.de/plugins).
+
+<!-- MGD-LEGAL -->
+---
+
+## Lizenz
+
+Kurz und einfach:
+
+- Das Theme gehört Michael Gahn DESIGN. Es gilt: **Alle Rechte vorbehalten** (siehe Datei `LICENSE`). Das heißt vereinfacht: Wer das Theme nutzen, weitergeben oder verändern will, braucht dafür die Erlaubnis von Michael Gahn DESIGN. Wie diese Erlaubnis genau aussieht, ist noch nicht festgelegt. Es ist keine Open-Source-Lizenz. So steht es auch in `theme/layout/theme.liquid` und so ist es bei den anderen MichaThemeV5-Themes.
+- Die Schriften im Theme stehen unter der SIL Open Font License 1.1. Die Texte stehen in `theme/snippets/mt-font-licenses.liquid`.
+- Fremder Code behält seine eigene Lizenz.
+
+Das ist keine Rechtsberatung; die Lizenzfrage wird noch rechtlich geprüft.
+
+## Impressum
+
+**Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz)**
+
+Michael Gahn DESIGN  
+Michael Gahn  
+Dr.-Theodor-Brugsch Str. 12  
+08529 Plauen  
+Sachsen  
+Deutschland
+
+Tel.: +49 (0) 151 59156639  
+E-Mail: Anfrage@Michael-Gahn.de
+
+Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:  
+Steuernummer: 223/222/02451  
+Ust-ID: DE288143343
+
+Wir sind zur Teilnahme an einem Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle weder verpflichtet noch bereit.
+
+**Redaktionell verantwortlich:**
+
+Michael Gahn DESIGN  
+Michael Gahn  
+Dr.-Theodor-Brugsch Str. 12  
+08529 Plauen  
+Sachsen  
+Deutschland
+
+Tel.: +49 (0) 151 59156639  
+E-Mail: Anfrage@Michael-Gahn.de
+<!-- /MGD-LEGAL -->
