@@ -1,5 +1,11 @@
 # Änderungen
 
+## [2.5.0] - 2026-12-03
+
+- Die Admin-Seite der App hat das neue MGD-Design, hell und dunkel, ruhiger ohne Emoji-Zeichen.
+- Das Shop-Theme selbst ist unverändert, es hat nur die neue Nummer.
+- ⚠️ Die neue App-Seite siehst du bei Shopify erst, wenn die App neu ausgerollt wurde.
+
 ## [2.1.1] - 2026-11-25
 
 - Aktueller Stand, einheitliche Version.
