@@ -1,4 +1,4 @@
-{% comment %}Meta Beschreibung + Open Graph / Twitter-Card, kein Fremd-Skript. OG-Bild Fallback > SEO-Einstellung{% endcomment %}
+{% comment %}Meta Beschreibung + Open Graph, kein Fremd-Skript. OG-Bild Fallback > SEO-Einstellung{% endcomment %}
 {%- assign mt_description = page_description | default: shop.description | strip_html | strip_newlines | truncate: 300 -%}
 {%- if mt_description != blank -%}
   <meta name="description" content="{{ mt_description | escape }}">
@@ -18,4 +18,3 @@
   <meta property="og:price:amount" content="{{ product.price | money_without_currency | strip_html | escape }}">
   <meta property="og:price:currency" content="{{ cart.currency.iso_code }}">
 {%- endif -%}
-<meta name="twitter:card" content="{% if mt_og_image != blank %}summary_large_image{% else %}summary{% endif %}">

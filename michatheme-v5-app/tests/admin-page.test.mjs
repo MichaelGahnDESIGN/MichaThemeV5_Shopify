@@ -34,3 +34,11 @@ test('einheitliches MGD-Design: Tokens, Bausteine und Umschalter sind lokal dabe
   }
   assert.match(page, /data-mgd-mode="dark"/);
 });
+
+test('Kopf hat die MGD Logo-Kachel wie die anderen Systeme, inline ohne fremdes Bild', () => {
+  const page = renderAdminPage('public-api-key');
+  const kopf = page.slice(page.indexOf('<header'), page.indexOf('</header>'));
+  assert.match(kopf, /<svg class="mgd-ui-mark" width="44" height="44"[^>]*aria-hidden="true"/);
+  assert.ok(kopf.indexOf('mgd-ui-mark') < kopf.indexOf('mgd-ui-head__text'));
+  assert.doesNotMatch(kopf, /<img/);
+});
