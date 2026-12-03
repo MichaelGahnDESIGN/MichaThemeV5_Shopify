@@ -8,3 +8,5 @@
 /* Basic_BTN Katalog */
 .mgd-ui .mgd-catalog-link{margin-top:var(--mgd-ui-space-5)}
 .mgd-visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* gewählter Umschalter bleibt unter der Maus lesbar */
+.mgd-ui .mgd-ui-mode button[aria-pressed="true"]:hover { color: var(--mgd-ui-brand-on-gold); }
