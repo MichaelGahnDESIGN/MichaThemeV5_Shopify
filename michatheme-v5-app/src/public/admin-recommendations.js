@@ -9,7 +9,7 @@
 
   function createCard(item) {
     const article = document.createElement('article');
-    article.className = 'mgd-card';
+    article.className = 'mgd-card mgd-ui-card';
     const icon = document.createElement('span');
     icon.className = 'mgd-card__icon';
     icon.setAttribute('aria-hidden', 'true');
@@ -25,7 +25,7 @@
   function appendCatalogLink(url) {
     if (!url) return;
     const link = document.createElement('a');
-    link.className = 'mgd-catalog-link';
+    link.className = 'mgd-ui-btn mgd-ui-btn--primary mgd-catalog-link';
     link.href = url;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';

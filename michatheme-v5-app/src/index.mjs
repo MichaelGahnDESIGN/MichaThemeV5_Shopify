@@ -59,6 +59,10 @@ http.createServer(async (request, response) => {
     }
     if (url.pathname === '/assets/admin-recommendations.js' && request.method === 'GET') return asset(response, 'admin-recommendations.js', 'application/javascript; charset=utf-8');
     if (url.pathname === '/assets/admin-recommendations.css' && request.method === 'GET') return asset(response, 'admin-recommendations.css', 'text/css; charset=utf-8');
+    // einheitliches MGD Design, Dateien 1:1 aus dem Baukasten
+    if (url.pathname === '/assets/mgd-tokens.css' && request.method === 'GET') return asset(response, 'mgd-tokens.css', 'text/css; charset=utf-8');
+    if (url.pathname === '/assets/mgd-ui.css' && request.method === 'GET') return asset(response, 'mgd-ui.css', 'text/css; charset=utf-8');
+    if (url.pathname === '/assets/mgd-mode.js' && request.method === 'GET') return asset(response, 'mgd-mode.js', 'application/javascript; charset=utf-8');
     if (url.pathname.startsWith('/proxy/')) return proxy(request, response, url);
     if (url.pathname.startsWith('/admin/')) return handleAdmin(request, response, url, { secret, apiKey: process.env.SHOPIFY_API_KEY, store, loadRecommendations });
     if (url.pathname === '/webhooks/events') return webhook(request, response);

@@ -17,16 +17,27 @@ export function renderAdminPage(apiKey) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="shopify-api-key" content="${safeApiKey}">
   <title>MGD Plugin-Empfehlungen</title>
+  <link rel="stylesheet" href="/assets/mgd-tokens.css">
+  <link rel="stylesheet" href="/assets/mgd-ui.css">
   <link rel="stylesheet" href="/assets/admin-recommendations.css">
   <script src="https://cdn.shopify.com/shopifycloud/app-bridge.js" data-api-key="${safeApiKey}"></script>
+  <script defer src="/assets/mgd-mode.js"></script>
   <script defer src="/assets/admin-recommendations.js"></script>
 </head>
-<body>
+<body class="mgd-ui mgd-page">
   <main class="mgd-admin" aria-labelledby="mgd-title">
-    <header class="mgd-admin__header">
-      <p class="mgd-admin__eyebrow">Micha Gahn Development</p>
-      <h1 id="mgd-title">Plugin-Empfehlungen</h1>
-      <p>Passende Erweiterungen für deinen Shopify-Shop.</p>
+    <header class="mgd-ui-head">
+      <div class="mgd-ui-head__text">
+        <h1 id="mgd-title">Plugin-Empfehlungen</h1>
+        <p>Passende Erweiterungen für deinen Shopify-Shop.</p>
+      </div>
+      <div class="mgd-ui-head__actions">
+        <div class="mgd-ui-mode" role="group" aria-label="Darstellung">
+          <button type="button" data-mgd-mode="auto" aria-pressed="true">Automatisch</button>
+          <button type="button" data-mgd-mode="light" aria-pressed="false">Hell</button>
+          <button type="button" data-mgd-mode="dark" aria-pressed="false">Dunkel</button>
+        </div>
+      </div>
     </header>
     <section aria-labelledby="mgd-recommendations-title">
       <h2 id="mgd-recommendations-title" class="mgd-visually-hidden">Empfehlungen</h2>

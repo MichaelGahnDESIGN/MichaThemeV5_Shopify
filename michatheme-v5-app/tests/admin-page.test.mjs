@@ -23,3 +23,14 @@ test('Karten-Client nutzt nur die geschützte lokale Empfehlungsroute', async ()
   assert.doesNotMatch(source, /theme\.michael-gahn\.de/);
   assert.doesNotMatch(source, /innerHTML/);
 });
+
+test('einheitliches MGD-Design: Tokens, Bausteine und Umschalter sind lokal dabei und werden ausgeliefert', async () => {
+  const page = renderAdminPage('public-api-key');
+  const server = await readFile(new URL('../src/index.mjs', import.meta.url), 'utf8');
+  for (const file of ['mgd-tokens.css', 'mgd-ui.css', 'mgd-mode.js']) {
+    assert.ok(page.includes(`/assets/${file}`), file);
+    assert.ok(server.includes(`'/assets/${file}'`), `Route ${file}`);
+    assert.ok((await readFile(new URL(`../src/public/${file}`, import.meta.url), 'utf8')).length > 100, file);
+  }
+  assert.match(page, /data-mgd-mode="dark"/);
+});
