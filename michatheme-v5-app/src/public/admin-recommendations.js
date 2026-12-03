@@ -2,7 +2,6 @@
 (() => {
   const endpoint = '/admin/recommendations';
   const catalogLabel = 'Alle Shopify-Erweiterungen ansehen';
-  const icons = { bell: '🔔', chart: '▥', code: '⌘', gear: '⚙', package: '◫', puzzle: '🧩', star: '★' };
   const status = document.querySelector('#mgd-status');
   const cards = document.querySelector('#mgd-recommendations');
   const setStatus = (message) => { status.textContent = message; };
@@ -10,13 +9,9 @@
   function createCard(item) {
     const article = document.createElement('article');
     article.className = 'mgd-card mgd-ui-card';
-    const icon = document.createElement('span');
-    icon.className = 'mgd-card__icon';
-    icon.setAttribute('aria-hidden', 'true');
-    icon.textContent = icons[item.icon] || '◆';
     const title = document.createElement('h3');
     title.textContent = item.name;
-    article.append(icon, title);
+    article.append(title);
     if (item.version) { const version = document.createElement('p'); version.className = 'mgd-card__version'; version.textContent = `Version ${item.version}`; article.append(version); }
     if (item.description) { const description = document.createElement('p'); description.textContent = item.description; article.append(description); }
     return article;
