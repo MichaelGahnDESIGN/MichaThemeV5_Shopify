@@ -1,5 +1,10 @@
 # Änderungen
 
+## [2.5.2] - 2026-12-12
+
+- Sauberes Release: neuer roter Nutzungshinweis mit Support-Hinweis, Impressum aufgeräumt.
+- Am Aussehen deines Shops ändert sich nichts. Der Baukasten (Kit 1.23.0) gilt nur für WordPress, hier bleibt es bei Baukasten 1.22.1.
+
 ## [2.5.1] - 2026-12-03
 
 - Die Admin-Seite der App hat das MGD-Logo im Kopf und die neuen Farben in Schwarz, Weiß und Rot (Baukasten 1.22.1).
