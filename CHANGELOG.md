@@ -1,5 +1,11 @@
 # Änderungen
 
+## [2.5.3] - 2026-12-14
+
+- Neuer Kopfbereich wie bei JTL, WooCommerce und Shopware: ruhiges Menü (die aktive Seite ist fett), große Suche mit grauer Fläche.
+- Am Handy stehen Menü-Knopf, Shopname und Symbole in einer Zeile, die Suche direkt darunter.
+- Die App bleibt bei Version 2.5.2, sie muss nicht neu ausgerollt werden.
+
 ## [2.5.2] - 2026-12-12
 
 - Sauberes Release: neuer roter Nutzungshinweis mit Support-Hinweis, Impressum aufgeräumt.

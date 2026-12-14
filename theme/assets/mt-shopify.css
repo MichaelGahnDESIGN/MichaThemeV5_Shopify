@@ -397,3 +397,34 @@ input[aria-invalid="true"], textarea[aria-invalid="true"], select[aria-invalid="
 .mt-video__frame { width: 100%; height: 100%; border: 0; }
 .mt-js .mt-js-hint { display: none; }
 .mt-gallery__item .mt-video { width: 100%; }
+
+/* Header 2.5.3 - wie JTL/Woo/Shopware: ruhiges Menü, große Suche, Handy Knopf+Logo+Symbole in einer Zeile, Suche drunter */
+.mt-menu a { font-weight: 400; padding-inline: .75rem; border-radius: var(--mt-r); border-bottom: 0; }
+.mt-menu a:hover { color: var(--mt-text); background: var(--mt-surface-2); }
+/* aktiv = fett, nicht nur Farbe */
+.mt-menu a[aria-current="page"] { color: var(--mt-text); font-weight: 700; }
+.mt-search--inline input { min-height: 48px; background: var(--mt-surface-2); border-color: transparent; }
+.mt-search--inline input:focus { background: var(--mt-surface); }
+.mt-search--inline .mt-icon-button { min-height: 48px; }
+.mt-nav-toggle { border-color: transparent; background: transparent; padding: 0; width: 44px; justify-content: center; }
+.mt-nav-toggle:hover { background: var(--mt-surface-2); }
+.mt-nav-toggle > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 47.99rem) {
+  .mt-header__inner { flex-wrap: wrap; gap: .5rem .25rem; }
+  .mt-nav-toggle { order: -1; }
+  .mt-header__brand { order: 0; flex: 1 1 0; min-width: 0; }
+  .mt-header .mt-logo { max-width: 100%; object-fit: contain; object-position: left center; }
+  /* Shopname am Handy kleiner, sonst klebt er am Modus-Knopf */
+  .mt-header__shop { margin: 0; min-width: 0; }
+  .mt-header .mt-site-title { display: block; font-size: var(--mt-text-lg); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding-inline-end: .5rem; }
+  .mt-header__tools { order: 1; flex: 0 0 auto; flex-wrap: nowrap; }
+  :root:not([data-mt-search="icon"]) .mt-header__search { display: flex; order: 2; flex: 0 0 100%; }
+  :root:not([data-mt-search="icon"]) .mt-search--inline { display: flex; width: 100%; }
+  .mt-search--inline input { flex: 1 1 auto; min-width: 0; }
+  :root:not([data-mt-search="icon"]) .mt-search-disclosure { display: none; }
+  .mt-header__nav.is-open .mt-menu a { min-height: 48px; }
+}
+@media (min-width: 64rem) {
+  :root:not([data-mt-header="centered"]) .mt-menu > .mt-menu__item:first-child > a { margin-inline-start: -.75rem; }
+  .mt-menu { gap: .25rem; }
+}
