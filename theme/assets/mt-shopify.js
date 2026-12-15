@@ -147,9 +147,61 @@
     window.addEventListener('resize', set);
   }
 
+  // Kaufkasten: Gesamt = Preis x Menge, Liefertermin aus Werktagen (ohne Sa/So), Handy-Leiste weg wenn echter Knopf sichtbar
+  function setupBuybox() {
+    var box = document.querySelector('[data-mt-buybox]');
+    if (!box) { return; }
+    var form = box.closest('form');
+    var qty = form ? form.querySelector('input[name="quantity"]') : null;
+    var out = box.querySelector('[data-mt-total]');
+    var cents = parseInt(box.getAttribute('data-price'), 10) || 0;
+    var money = box.getAttribute('data-money') || '';
+    // Waehrungsformat vom Shop uebernehmen: Zahl im Text tauschen, Rest (Zeichen, Abstand) bleibt
+    var fmt = function (c) {
+      var m = money.match(/[0-9][0-9.,\s\u00a0]*[0-9]/);
+      if (!m) { return money; }
+      var dec = /,[0-9]{2}$/.test(m[0]) ? ',' : '.';
+      var grp = dec === ',' ? '.' : ',';
+      var v = (c / 100).toFixed(2).split('.');
+      var whole = v[0].replace(/\B(?=(\d{3})+(?!\d))/g, grp);
+      return money.replace(m[0], whole + dec + v[1]);
+    };
+    if (qty && out) {
+      qty.addEventListener('input', function () {
+        var n = Math.max(1, parseInt(qty.value, 10) || 1);
+        out.textContent = fmt(cents * n);
+      });
+    }
+    var del = box.querySelector('[data-mt-delivery]');
+    if (del) {
+      var m = (del.getAttribute('data-mt-delivery') || '').match(/^\s*(\d{1,2})\s*(?:[-–]\s*(\d{1,2}))?\s*$/);
+      if (m) {
+        var lo = parseInt(m[1], 10), hi = m[2] ? parseInt(m[2], 10) : lo;
+        var add = function (n) {
+          var d = new Date();
+          while (n > 0) { d.setDate(d.getDate() + 1); if (d.getDay() !== 0 && d.getDay() !== 6) { n--; } }
+          return d;
+        };
+        var lang = del.getAttribute('data-lang') || document.documentElement.lang || 'de';
+        var f = new Intl.DateTimeFormat(lang, { weekday: 'short', day: 'numeric', month: 'numeric' });
+        var a = f.format(add(lo)), b = f.format(add(Math.max(lo, hi)));
+        del.querySelector('[data-mt-delivery-out]').textContent = (del.getAttribute('data-prefix') || '') + ' ' + (a === b ? a : a + ' – ' + b);
+        del.hidden = false;
+      }
+    }
+    var bar = document.querySelector('[data-mt-sticky-bar]');
+    var btn = form ? form.querySelector('.mt-buy__button') : null;
+    if (bar && btn && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (e) {
+        bar.classList.toggle('is-away', e[0].isIntersecting);
+      }).observe(btn);
+    }
+  }
+
   setupHeaderHeight();
   setupNav();
   setupTabs();
   setupConsent();
   setupRecommendations();
+  setupBuybox();
 })();

@@ -1,5 +1,12 @@
 # Änderungen
 
+## [2.5.5] - 2026-12-15
+
+- Produktseite: Varianten als Knöpfe statt Auswahlliste. Nicht lieferbare Werte bleiben sichtbar, aber durchgestrichen. Jeder Knopf ist ein normaler Link, die Seite lädt Preis, Grundpreis und Lager frisch vom Server.
+- Kaufkasten direkt über dem Kaufknopf: Preis, Versand (wird an der Kasse berechnet, mit Link zu den Versandkosten), Gesamt (Preis mal Menge) und ein voraussichtlicher Liefertermin als Datum.
+- Neue Einstellung „Lieferzeit in Werktagen“ unter Rechtliches, zum Beispiel 2-3. Je Artikel überschreibbar mit dem Metafeld mt.lieferzeit_tage. Leer = kein Datum.
+- Die feste Kaufleiste am Handy klappt weg, solange der echte Kaufknopf zu sehen ist.
+
 ## [2.5.4] - 2026-12-15
 
 - Startseite: Die Vorteile stehen als schmale Leiste direkt unter dem Kopf. Die alte Darstellung mit Kästen ist im Abschnitt einstellbar.

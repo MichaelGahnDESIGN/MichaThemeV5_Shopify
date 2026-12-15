@@ -61,19 +61,28 @@
     {%- endif -%}
 
     {%- unless product.has_only_default_variant -%}
-      <form class="mt-variant-picker" method="get" action="{{ product.url }}" data-mt-variant-form>
-        <div class="mt-field">
-          <label for="mt-variant-{{ section.id }}">{{ 'products.variant' | t }}</label>
-          <select id="mt-variant-{{ section.id }}" name="variant">
-            {%- for variant in product.variants -%}
-              <option value="{{ variant.id }}"{% if variant.id == current_variant.id %} selected{% endif %}>
-                {{ variant.title | escape }}{% unless variant.available %} – {{ 'products.sold_out' | t }}{% endunless %}
-              </option>
-            {%- endfor -%}
-          </select>
-        </div>
-        <button type="submit" class="mt-btn mt-btn--ghost">{{ 'products.choose_variant' | t }}</button>
-      </form>
+      {%- comment -%}Varianten als Knöpfe - jeder Wert ist ein Link auf die passende Variante (Server liefert Preis, Grundpreis, Lager), geht ohne JS, kein Auto-Reload (WCAG 3.2.2){%- endcomment -%}
+      <div class="mt-options">
+        {%- for option in product.options_with_values -%}
+          <div class="mt-option" role="group" aria-labelledby="mt-opt-{{ section.id }}-{{ forloop.index }}">
+            <p class="mt-option__label" id="mt-opt-{{ section.id }}-{{ forloop.index }}">{{ option.name | escape }}: <b>{{ option.selected_value | escape }}</b></p>
+            <ul class="mt-option__values" role="list">
+              {%- for value in option.values -%}
+                {%- assign mt_v = value.variant -%}
+                <li>
+                  {%- if value.selected -%}
+                    <span class="mt-option__value is-on{% unless value.available %} is-off{% endunless %}" aria-current="true">{{ value | escape }}{% unless value.available %}<span class="mt-visually-hidden"> – {{ 'products.option_unavailable' | t }}</span>{% endunless %}</span>
+                  {%- elsif mt_v -%}
+                    <a class="mt-option__value{% unless value.available %} is-off{% endunless %}" href="{{ mt_v.url }}" rel="nofollow">{{ value | escape }}{% unless value.available %}<span class="mt-visually-hidden"> – {{ 'products.option_unavailable' | t }}</span>{% endunless %}</a>
+                  {%- else -%}
+                    <span class="mt-option__value is-off is-none">{{ value | escape }}<span class="mt-visually-hidden"> – {{ 'products.option_unavailable' | t }}</span></span>
+                  {%- endif -%}
+                </li>
+              {%- endfor -%}
+            </ul>
+          </div>
+        {%- endfor -%}
+      </div>
     {%- endunless -%}
 
     {%- form 'product', product, id: mt_form_id, class: 'mt-buy', novalidate: 'novalidate' -%}
@@ -82,6 +91,16 @@
         <label for="mt-qty-{{ section.id }}">{{ 'products.quantity' | t }}</label>
         <input type="number" id="mt-qty-{{ section.id }}" name="quantity" value="1" min="1" inputmode="numeric">
       </div>
+      {%- comment -%}Kaufkasten: Preis, Versand, Gesamt (Preis x Menge), Liefertermin aus Werktagen - Versand kennt erst die Kasse (Land){%- endcomment -%}
+      {%- assign mt_days = product.metafields.mt.lieferzeit_tage.value | default: settings.mt_delivery_days | strip -%}
+      <dl class="mt-buybox" data-mt-buybox data-price="{{ current_variant.price }}" data-money="{{ current_variant.price | money | escape }}">
+        <div><dt>{{ 'products.price_each' | t }}</dt><dd>{{ current_variant.price | money }}</dd></div>
+        <div><dt>{{ 'products.shipping' | t }}</dt><dd>{% if shop.shipping_policy.url != blank %}<a href="{{ shop.shipping_policy.url }}">{{ 'products.shipping_at_checkout' | t }}</a>{% else %}{{ 'products.shipping_at_checkout' | t }}{% endif %}</dd></div>
+        <div class="mt-buybox__total"><dt>{{ 'products.total' | t }}</dt><dd data-mt-total aria-live="polite">{{ current_variant.price | money }}</dd></div>
+        {%- if current_variant.available and mt_days != blank -%}
+          <div class="mt-buybox__date" data-mt-delivery="{{ mt_days | escape }}" data-lang="{{ request.locale.iso_code }}" data-prefix="{{ 'products.delivery_prefix' | t | escape }}" hidden><dt>{{ 'products.delivery_label' | t }}</dt><dd data-mt-delivery-out></dd></div>
+        {%- endif -%}
+      </dl>
       {%- if current_variant.available -%}
         <button type="submit" name="add" class="mt-btn mt-buy__button">{{ 'products.add_to_cart' | t }}</button>
       {%- else -%}
@@ -138,7 +157,7 @@
 </div>
 
 {%- if current_variant.available -%}
-  <div class="mt-sticky-cart">
+  <div class="mt-sticky-cart" data-mt-sticky-bar>
     <button type="submit" form="{{ mt_form_id }}" name="add" class="mt-btn mt-sticky-cart__button">
       {{ 'products.add_to_cart' | t }} – {{ current_variant.price | money }}
     </button>

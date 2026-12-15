@@ -890,6 +890,10 @@
                     "label": "Lieferzeit",
                     "info": "Standard für alle Artikel, zum Beispiel „Lieferzeit: 2–4 Werktage“. Bitte nur eintragen, was Sie wirklich einhalten. Je Artikel überschreibbar mit dem Produkt-Metafeld mt.lieferzeit (einzeiliger Text). Leer = keine Angabe."
                 },
+                "mt_delivery_days": {
+                    "label": "Lieferzeit in Werktagen (für den Liefertermin)",
+                    "info": "Zum Beispiel 2-3. Daraus zeigt die Artikelseite einen voraussichtlichen Liefertermin als Datum (ohne Wochenende, Feiertage zählen nicht mit). Nur eintragen, was Sie wirklich einhalten. Je Artikel überschreibbar mit dem Metafeld mt.lieferzeit_tage. Leer = kein Datum."
+                },
                 "mt_legal_lowest_price": {
                     "label": "Niedrigster Preis der letzten 30 Tage bei Streichpreisen",
                     "info": "Shopify speichert keine Preishistorie. Den Wert pflegen Sie im Metafeld mt.lowest_price_30 (Typ Geldbetrag, an Variante oder Produkt). Fehlt er bei einem Streichpreis, erscheint nur im Theme-Editor ein Hinweis. Technischer Hinweis, keine Rechtsberatung.",

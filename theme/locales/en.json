@@ -59,7 +59,14 @@
         "gpsr_responsible": "Responsible person in the EU",
         "gpsr_contact": "Contact",
         "gpsr_safety": "Safety information",
-        "in_stock": "In stock"
+        "in_stock": "In stock",
+        "option_unavailable": "unavailable",
+        "price_each": "Price",
+        "shipping": "Shipping",
+        "shipping_at_checkout": "calculated at checkout",
+        "total": "Total",
+        "delivery_label": "Delivery",
+        "delivery_prefix": "estimated"
     },
     "collection": {
         "filter": "Filter and sort",

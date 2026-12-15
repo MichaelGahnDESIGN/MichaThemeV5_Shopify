@@ -890,6 +890,10 @@
                     "label": "Delivery time",
                     "info": "Default for all products, for example “Delivery time: 2–4 working days”. Only enter what you really keep. Can be overridden per product with the product metafield mt.lieferzeit (single line text). Empty = no information."
                 },
+                "mt_delivery_days": {
+                    "label": "Delivery time in working days (for the delivery date)",
+                    "info": "For example 2-3. The product page then shows an estimated delivery date (weekends skipped, public holidays not counted). Only enter what you really keep. Can be overridden per product with the metafield mt.lieferzeit_tage. Empty = no date."
+                },
                 "mt_legal_lowest_price": {
                     "label": "Lowest price of the last 30 days for strike-through prices",
                     "info": "Shopify does not store a price history. Maintain the value in the metafield mt.lowest_price_30 (type money, on the variant or product). If it is missing for a strike-through price, a note appears in the theme editor only. Technical note, not legal advice.",

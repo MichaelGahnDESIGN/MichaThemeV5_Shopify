@@ -451,3 +451,24 @@ input[aria-invalid="true"], textarea[aria-invalid="true"], select[aria-invalid="
 .mt-card__stock { margin: 0; min-height: 1.4em; display: flex; align-items: center; gap: .4rem; font-size: var(--mt-text-sm); color: var(--mt-success); }
 .mt-card__dot { width: .5rem; height: .5rem; border-radius: 50%; background: currentColor; flex: none; }
 .mt-card__delivery { color: var(--mt-text-muted); }
+
+/* Produktseite 2.5.5 - Varianten als Knoepfe, Kaufkasten ueber dem Knopf, Handy-Leiste weg wenn Knopf sichtbar */
+.mt-options { display: grid; gap: 1rem; margin-block: var(--mt-gap); }
+.mt-option__label { margin: 0 0 .5rem; font-size: var(--mt-text-sm); color: var(--mt-text-muted); }
+.mt-option__label b { color: var(--mt-text); }
+.mt-option__values { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.mt-option__value { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0 1rem; border: 1px solid var(--mt-border-strong, var(--mt-border)); border-radius: var(--mt-r); background: var(--mt-surface); color: var(--mt-text); text-decoration: none; font-weight: 400; }
+a.mt-option__value:hover { border-color: var(--mt-text); color: var(--mt-text); }
+.mt-option__value.is-on { border: 2px solid var(--mt-text); font-weight: 700; }
+.mt-option__value.is-off { color: var(--mt-text-subtle, var(--mt-text-muted)); text-decoration: line-through; }
+.mt-option__value.is-on.is-off { text-decoration: line-through; }
+.mt-option__value.is-none { opacity: .5; cursor: not-allowed; }
+.mt-buybox { margin: 0; padding: 1rem; border: 1px solid var(--mt-border); border-radius: var(--mt-r); background: var(--mt-surface-2); display: grid; gap: .35rem; font-size: var(--mt-text-sm); }
+.mt-buybox > div { display: flex; justify-content: space-between; gap: 1rem; }
+.mt-buybox dt { color: var(--mt-text-muted); font-weight: 400; }
+.mt-buybox dd { margin: 0; text-align: end; font-variant-numeric: tabular-nums; }
+.mt-buybox__total { padding-top: .35rem; border-top: 1px solid var(--mt-border); font-size: var(--mt-text-lg); font-weight: 700; }
+.mt-buybox__total dt { color: var(--mt-text); font-weight: 700; }
+.mt-buybox__date dd { color: var(--mt-success); font-weight: 700; }
+.mt-sticky-cart { transition: transform .2s ease-out, visibility 0s; }
+.mt-sticky-cart.is-away { transform: translateY(110%); visibility: hidden; transition: transform .2s ease-out, visibility 0s .2s; }

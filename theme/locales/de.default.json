@@ -59,7 +59,14 @@
         "gpsr_responsible": "Verantwortliche Person in der EU",
         "gpsr_contact": "Kontakt",
         "gpsr_safety": "Sicherheitshinweise",
-        "in_stock": "Lieferbar"
+        "in_stock": "Lieferbar",
+        "option_unavailable": "nicht lieferbar",
+        "price_each": "Preis",
+        "shipping": "Versand",
+        "shipping_at_checkout": "an der Kasse berechnet",
+        "total": "Gesamt",
+        "delivery_label": "Liefertermin",
+        "delivery_prefix": "voraussichtlich"
     },
     "collection": {
         "filter": "Filter und Sortierung",
