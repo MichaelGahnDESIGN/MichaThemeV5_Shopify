@@ -2,7 +2,7 @@
     {
         "name": "theme_info",
         "theme_name": "MichaThemeV5",
-        "theme_version": "2.5.9",
+        "theme_version": "2.5.10",
         "theme_author": "Michael Gahn DESIGN",
         "theme_documentation_url": "https://theme.michael-gahn.de",
         "theme_support_url": "https://theme.michael-gahn.de"
@@ -557,6 +557,12 @@
                 "id": "mt_footer_payment",
                 "label": "t:settings_schema.mt_footer.settings.mt_footer_payment.label",
                 "default": true
+            },
+            {
+                "type": "text",
+                "id": "mt_footer_payment_list",
+                "label": "t:settings_schema.mt_footer.settings.mt_footer_payment_list.label",
+                "info": "t:settings_schema.mt_footer.settings.mt_footer_payment_list.info"
             },
             {
                 "type": "checkbox",

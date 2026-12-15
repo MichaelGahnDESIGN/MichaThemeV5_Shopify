@@ -661,6 +661,10 @@
                 "mt_footer_payment": {
                     "label": "Zahlungsarten im Footer zeigen"
                 },
+                "mt_footer_payment_list": {
+                    "label": "Zahlungsarten",
+                    "info": "Namen mit Komma trennen, z. B. PayPal, Visa, Klarna. Erscheinen als schlichte Schilder im Footer. Leer = Shopify zeigt die eingerichteten Zahlungsarten als Symbole."
+                },
                 "mt_footer_trust": {
                     "label": "Vertrauens-Hinweise zeigen",
                     "info": "Zum Beispiel Rückgabe, Versand, Support. Nur Aussagen eintragen, die stimmen."

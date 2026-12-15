@@ -1,5 +1,11 @@
 # Änderungen
 
+## [2.5.10] - 2026-12-15
+
+- Footer: Vertrauens-Hinweise jetzt oben im Footer als eine Zeile mit feinen Trennlinien und Haken statt einzelner Kästen. Spalten: Shopname mit Newsletter, Menü, Rechtliches, Versand. Links ruhig in Grau.
+- Neue Einstellung „Zahlungsarten“: Namen mit Komma trennen, sie erscheinen als schlichte Schilder neben dem Copyright. Leer = Shopify zeigt wie bisher die eingerichteten Zahlungsarten als Symbole.
+- Handy: Footer-Gruppen klappen per Plus/Minus auf, Platz für den Barrierefrei-Knopf.
+
 ## [2.5.9] - 2026-12-15
 
 - Passwortseite (Shop mit Passwort): ruhig und mittig, Shopname groß, großes Feld mit Augen-Knopf zum Anzeigen des Passworts, „Shop betreten“ in Textfarbe über die ganze Breite.

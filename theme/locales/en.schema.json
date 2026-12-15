@@ -661,6 +661,10 @@
                 "mt_footer_payment": {
                     "label": "Show payment methods in the footer"
                 },
+                "mt_footer_payment_list": {
+                    "label": "Payment methods",
+                    "info": "Separate names with commas, e.g. PayPal, Visa, Klarna. Shown as plain labels in the footer. Empty = Shopify shows your active payment methods as icons."
+                },
                 "mt_footer_trust": {
                     "label": "Show trust notes",
                     "info": "For example returns, shipping, support. Only enter statements that are true."

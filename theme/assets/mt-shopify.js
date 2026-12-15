@@ -304,3 +304,13 @@
     });
   });
 })();
+
+// Footer: am Handy starten die Gruppen zugeklappt, am Rechner bleiben sie offen
+(function () {
+  'use strict';
+  var mq = window.matchMedia('(max-width: 749px)');
+  document.querySelectorAll('details[data-mt-fcol]').forEach(function (d) {
+    if (mq.matches) { d.open = false; }
+    d.addEventListener('toggle', function () { if (!mq.matches && !d.open) { d.open = true; } });
+  });
+})();

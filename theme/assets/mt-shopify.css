@@ -579,3 +579,42 @@ a.mt-option__value:hover { border-color: var(--mt-text); color: var(--mt-text); 
 .mt-pw__btn { position: absolute; top: 50%; right: .25rem; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0; transform: translateY(-50%); border: 0; border-radius: 999px; background: transparent; color: var(--mt-text-muted); cursor: pointer; }
 .mt-pw__btn[hidden] { display: none; }
 .mt-pw__btn:hover, .mt-pw__btn[aria-pressed="true"] { color: var(--mt-text); background: var(--mt-surface-2); }
+
+/* Footer 2.5.10 - ruhige Flaeche, Vertrauens-Zeile, Spalten, Zahlungsarten als Schilder. Keine Streifen, keine Karten */
+.mt-footer__inner { padding-block: calc(var(--mt-gap) * 2.5) var(--mt-gap); }
+@media (min-width: 750px) {
+  :root[data-mt-footer="columns"] .mt-footer__inner { grid-template-columns: minmax(0, 1.4fr) repeat(auto-fit, minmax(12rem, 1fr)); }
+}
+/* Vertrauens-Zeile: eine Zeile mit feinen Trennlinien statt einzelner Kaesten */
+.mt-ftrust { border-bottom: 1px solid var(--mt-border); }
+.mt-ftrust .mt-trust { width: min(100% - 2rem, 80rem); margin-inline: auto; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 0; }
+.mt-ftrust .mt-trust li { display: flex; align-items: center; gap: .625rem; padding: 1rem 1.25rem; border: 0; border-radius: 0; background: none; font-weight: 700; font-size: var(--mt-text-sm); }
+.mt-ftrust .mt-trust li + li { border-left: 1px solid var(--mt-border); }
+.mt-ftrust .mt-trust li::before { content: ""; flex: none; width: 18px; height: 18px; background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='m8 12 3 3 5-6'/%3E%3C/svg%3E") center/contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='m8 12 3 3 5-6'/%3E%3C/svg%3E") center/contain no-repeat; }
+/* Spalten: Ueberschrift fett, Links ruhig grau */
+.mt-footer__name { font-weight: 700; font-size: 1.125rem; margin: 0 0 .5rem; }
+.mt-footer__brand .mt-footer__text { color: var(--mt-text-muted); font-size: var(--mt-text-sm); max-width: 32ch; }
+.mt-fcol summary { list-style: none; font-weight: 700; cursor: default; pointer-events: none; }
+.mt-fcol summary::-webkit-details-marker { display: none; }
+.mt-fcol .mt-footer__list a, .mt-fcol .mt-link-button { color: var(--mt-text-muted); min-height: 36px; text-decoration: none; }
+.mt-fcol .mt-footer__list a:hover, .mt-fcol .mt-footer__list a:focus-visible, .mt-fcol .mt-link-button:hover { color: var(--mt-text); text-decoration: underline; text-underline-offset: 3px; }
+/* Fusszeile: Copyright links, Zahlungsarten rechts */
+.mt-footer__bar { width: min(100% - 2rem, 80rem); margin-inline: auto; display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; justify-content: space-between; padding-block: var(--mt-gap); border-top: 1px solid var(--mt-border); }
+.mt-footer__bar .mt-footer__copy { width: auto; margin: 0; padding: 0; border: 0; }
+.mt-pay { display: flex; flex-wrap: wrap; gap: .375rem; list-style: none; margin: 0; padding: 0; }
+.mt-pay li { display: inline-flex; align-items: center; min-height: 28px; padding: 0 .625rem; border: 1px solid var(--mt-border); border-radius: 6px; background: var(--mt-bg); color: var(--mt-text); font-size: .75rem; font-weight: 700; white-space: nowrap; }
+:root[data-mt-footer="centered"] .mt-footer__bar { justify-content: center; }
+/* Handy: Gruppen klappen per Plus/Minus, Platz fuer den Barrierefrei-Knopf */
+@media (max-width: 749px) {
+  .mt-ftrust .mt-trust { grid-template-columns: minmax(0, 1fr); width: 100%; }
+  .mt-ftrust .mt-trust li + li { border-left: 0; border-top: 1px solid var(--mt-border); }
+  .mt-footer__inner { gap: 0; }
+  .mt-footer__brand { padding-bottom: var(--mt-gap); }
+  .mt-fcol { border-top: 1px solid var(--mt-border); }
+  .mt-fcol:last-child { border-bottom: 1px solid var(--mt-border); }
+  .mt-fcol summary { pointer-events: auto; cursor: pointer; display: flex; align-items: center; justify-content: space-between; min-height: 52px; margin: 0; }
+  .mt-fcol summary::after { content: "+"; font-weight: 400; font-size: 1.375rem; line-height: 1; }
+  .mt-fcol[open] summary::after { content: "\2212"; }
+  .mt-fcol[open] > :not(summary) { padding-bottom: .75rem; }
+  .mt-footer__bar { flex-direction: column-reverse; align-items: flex-start; border-top: 0; padding-bottom: 6rem; }
+}
