@@ -290,4 +290,17 @@
   setupFiltersBox();
   setupGallery();
   setupCart();
+
+  // Passwortseite: Augen-Knopf zum Anzeigen/Verbergen
+  document.querySelectorAll('[data-mt-pw-toggle]').forEach(function (btn) {
+    var input = document.getElementById(btn.getAttribute('aria-controls'));
+    if (!input) { return; }
+    btn.hidden = false;
+    btn.addEventListener('click', function () {
+      var show = input.type === 'password';
+      input.type = show ? 'text' : 'password';
+      btn.setAttribute('aria-pressed', show ? 'true' : 'false');
+      btn.setAttribute('aria-label', btn.getAttribute(show ? 'data-hide' : 'data-show'));
+    });
+  });
 })();

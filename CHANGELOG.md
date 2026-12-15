@@ -1,5 +1,10 @@
 # Änderungen
 
+## [2.5.9] - 2026-12-15
+
+- Passwortseite (Shop mit Passwort): ruhig und mittig, Shopname groß, großes Feld mit Augen-Knopf zum Anzeigen des Passworts, „Shop betreten“ in Textfarbe über die ganze Breite.
+- Kundenkonto und Anmeldung zeigt Shopify selbst (neue Kundenkonten). Farben und Logo dafür stellst du in Shopify im Editor für Kasse und Kundenkonten ein, das Theme kann diese Seiten nicht gestalten.
+
 ## [2.5.8] - 2026-12-15
 
 - Warenkorb: Artikel als ruhige Liste statt Tabelle, Summe rechts auf ruhiger Fläche (bleibt beim Scrollen stehen), „Zur Kasse“ in Textfarbe.

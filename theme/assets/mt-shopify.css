@@ -560,3 +560,22 @@ a.mt-option__value:hover { border-color: var(--mt-text); color: var(--mt-text); 
   body:has(mgd-barrierefrei) .mt-cart-bar { padding-left: 5.25rem; }
 }
 @media (prefers-reduced-motion: reduce) { .mt-cart-bar { transition: none; } }
+
+/* Konto + Login 2.5.9 - Passwortseite ruhig und mittig. Kundenkonten selbst hostet Shopify (neue Kundenkonten) */
+.mt-template-password .mt-main { min-height: 100vh; min-height: 100dvh; display: flex; align-items: center; }
+/* Shopify packt die Section in ein eigenes div > das muss die volle Breite bekommen */
+.mt-template-password .mt-main > .shopify-section { width: 100%; }
+.mt-password__box { max-width: 26rem; margin: 0 auto; padding-block: 3rem; }
+.mt-password__title { margin: 0 0 .5rem; font-size: clamp(2rem, 6vw, 2.75rem); line-height: 1.1; letter-spacing: -.02em; }
+.mt-password__msg { margin: 0 0 1.5rem; color: var(--mt-text-muted); }
+.mt-password__form { display: grid; gap: 1rem; margin-top: 1.5rem; }
+.mt-password__form .mt-field { margin: 0; }
+.mt-password__form input[type="password"], .mt-password__form input[type="text"] { width: 100%; min-height: 48px; border-radius: var(--mt-r); }
+.mt-password .mt-password__submit { width: 100%; min-height: 48px; border: 1px solid var(--mt-text); border-radius: 999px; background: var(--mt-text); color: var(--mt-bg); font-weight: 700; }
+.mt-password .mt-password__submit:hover, .mt-password .mt-password__submit:focus-visible { background: color-mix(in srgb, var(--mt-text) 85%, var(--mt-bg)); border-color: color-mix(in srgb, var(--mt-text) 85%, var(--mt-bg)); color: var(--mt-bg); }
+/* Augen-Knopf */
+.mt-pw { position: relative; }
+.mt-pw > input { padding-right: 3rem; }
+.mt-pw__btn { position: absolute; top: 50%; right: .25rem; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0; transform: translateY(-50%); border: 0; border-radius: 999px; background: transparent; color: var(--mt-text-muted); cursor: pointer; }
+.mt-pw__btn[hidden] { display: none; }
+.mt-pw__btn:hover, .mt-pw__btn[aria-pressed="true"] { color: var(--mt-text); background: var(--mt-surface-2); }

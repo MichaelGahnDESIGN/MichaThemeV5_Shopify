@@ -145,6 +145,8 @@
   },
   "password": {
     "label": "Password",
+    "show": "Show password",
+    "hide": "Hide password",
     "submit": "Enter shop"
   },
   "gift_card": {
