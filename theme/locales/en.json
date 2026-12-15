@@ -53,6 +53,8 @@
         "shipping_returns": "Shipping and returns",
         "gallery": "Product images",
         "media_n": "Image {{ n }} of {{ count }}",
+        "media_prev": "Previous image",
+        "media_next": "Next image",
         "unavailable": "Currently not available",
         "gpsr_title": "Product safety",
         "gpsr_manufacturer": "Manufacturer",

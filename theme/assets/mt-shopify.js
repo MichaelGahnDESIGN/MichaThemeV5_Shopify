@@ -148,6 +148,48 @@
   }
 
   // Kaufkasten: Gesamt = Preis x Menge, Liefertermin aus Werktagen (ohne Sa/So), Handy-Leiste weg wenn echter Knopf sichtbar
+  // Galerie: Pfeile, aktives Vorschaubild, Start beim Bild der Variante. Ohne JS bleibt Wischen + Sprunglinks
+  function setupGallery() {
+    document.querySelectorAll('[data-mt-gallery-box]').forEach(function (wrap) {
+      var list = wrap.querySelector('.mt-gallery');
+      var items = list ? list.children : [];
+      if (!list || items.length < 2) { return; }
+      var thumbs = wrap.parentElement.querySelectorAll('.mt-thumbs__link');
+      var prev = wrap.querySelector('[data-mt-gallery-prev]');
+      var next = wrap.querySelector('[data-mt-gallery-next]');
+      var smooth = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+      var idx = function () { return Math.round(list.scrollLeft / Math.max(1, list.clientWidth)); };
+      var go = function (i, how) {
+        i = Math.max(0, Math.min(items.length - 1, i));
+        list.scrollTo({ left: i * list.clientWidth, behavior: how || smooth });
+      };
+      var paint = function () {
+        var i = idx();
+        thumbs.forEach(function (t, n) {
+          if (n === i) { t.setAttribute('aria-current', 'true'); } else { t.removeAttribute('aria-current'); }
+        });
+        if (prev) { prev.disabled = i === 0; }
+        if (next) { next.disabled = i >= items.length - 1; }
+      };
+      var ticking = false;
+      list.addEventListener('scroll', function () {
+        if (ticking) { return; }
+        ticking = true;
+        requestAnimationFrame(function () { ticking = false; paint(); });
+      }, { passive: true });
+      list.addEventListener('scrollend', paint);
+      thumbs.forEach(function (t, n) {
+        // Sprunglink abfangen, sonst springt die ganze Seite
+        t.addEventListener('click', function (e) { e.preventDefault(); go(n); });
+      });
+      if (prev) { prev.hidden = false; prev.addEventListener('click', function () { go(idx() - 1); }); }
+      if (next) { next.hidden = false; next.addEventListener('click', function () { go(idx() + 1); }); }
+      var start = document.getElementById(wrap.getAttribute('data-mt-start') || '');
+      if (start) { go(Array.prototype.indexOf.call(items, start), 'instant'); }
+      paint();
+    });
+  }
+
   function setupBuybox() {
     var box = document.querySelector('[data-mt-buybox]');
     if (!box) { return; }
@@ -204,4 +246,5 @@
   setupConsent();
   setupRecommendations();
   setupBuybox();
+  setupGallery();
 })();

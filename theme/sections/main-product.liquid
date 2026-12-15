@@ -8,6 +8,8 @@
 <div class="mt-container mt-product">
   <div class="mt-product__gallery">
     {%- if product.media.size > 0 -%}
+      {%- comment -%}Galerie: ohne JS Wischen + Sprunglinks, mit JS Pfeile, aktives Vorschaubild, Start bei der Varianten-Bild{%- endcomment -%}
+      <div class="mt-gallery-wrap" data-mt-gallery-box data-mt-start="mt-media-{{ section.id }}-{{ current_variant.featured_media.id | default: product.featured_media.id }}">
       <ul class="mt-gallery" role="list" tabindex="0" aria-label="{{ 'products.gallery' | t | escape }}">
         {%- for media in product.media -%}
           <li class="mt-gallery__item" id="mt-media-{{ section.id }}-{{ media.id }}">
@@ -30,6 +32,11 @@
           </li>
         {%- endfor -%}
       </ul>
+      {%- if product.media.size > 1 -%}
+        <button type="button" class="mt-gallery__nav mt-gallery__nav--prev" data-mt-gallery-prev aria-label="{{ 'products.media_prev' | t | escape }}" hidden><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="mt-gallery__nav mt-gallery__nav--next" data-mt-gallery-next aria-label="{{ 'products.media_next' | t | escape }}" hidden><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      {%- endif -%}
+      </div>
       {%- if product.media.size > 1 -%}
         <ul class="mt-thumbs" role="list">
           {%- for media in product.media -%}

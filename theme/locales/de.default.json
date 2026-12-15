@@ -53,6 +53,8 @@
         "shipping_returns": "Versand und Rückgabe",
         "gallery": "Produktbilder",
         "media_n": "Bild {{ n }} von {{ count }}",
+        "media_prev": "Vorheriges Bild",
+        "media_next": "Nächstes Bild",
         "unavailable": "Derzeit nicht lieferbar",
         "gpsr_title": "Produktsicherheit",
         "gpsr_manufacturer": "Hersteller",
