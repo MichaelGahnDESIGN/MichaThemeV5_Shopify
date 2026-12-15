@@ -42,3 +42,14 @@ test('Kopf hat die MGD Logo-Kachel wie die anderen Systeme, inline ohne fremdes 
   assert.ok(kopf.indexOf('mgd-ui-mark') < kopf.indexOf('mgd-ui-head__text'));
   assert.doesNotMatch(kopf, /<img/);
 });
+
+test('Hell/Dunkel-Umschalter nur mit Icons, Name als aria-label und Hinweis, aktiv mit rotem Ring (Kit 1.31)', async () => {
+  const page = renderAdminPage('public-api-key');
+  for (const [k, name] of [['auto', 'Automatisch'], ['light', 'Hell'], ['dark', 'Dunkel']]) {
+    assert.match(page, new RegExp(`data-mgd-mode="${k}"[^>]*aria-label="${name}"[^>]*title="[^"]+"><svg `));
+  }
+  assert.doesNotMatch(page, />(Automatisch|Hell|Dunkel)<\/button>/);
+  const css = await readFile(new URL('../src/public/mgd-ui.css', import.meta.url), 'utf8');
+  assert.match(css, /\.mgd-ui-mode button:has\(svg\)/);
+  assert.match(css, /\.mgd-ui-mode button\[aria-pressed="true"\] \{[^}]*box-shadow: 0 0 0 2px #ff6b6e/);
+});
