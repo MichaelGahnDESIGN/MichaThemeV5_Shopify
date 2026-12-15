@@ -1,5 +1,11 @@
 # Änderungen
 
+## [2.5.6] - 2026-12-15
+
+- Produktgalerie: runde Pfeile im Bild zum Blättern, das aktive Vorschaubild hat einen klaren Rahmen. Ein Klick auf ein Vorschaubild blättert ruhig, die Seite springt nicht mehr.
+- Die Galerie startet beim Bild der gewählten Variante.
+- Ohne JavaScript geht weiter alles: wischen und die Vorschaubilder als Sprunglinks.
+
 ## [2.5.5] - 2026-12-15
 
 - Produktseite: Varianten als Knöpfe statt Auswahlliste. Nicht lieferbare Werte bleiben sichtbar, aber durchgestrichen. Jeder Knopf ist ein normaler Link, die Seite lädt Preis, Grundpreis und Lager frisch vom Server.
