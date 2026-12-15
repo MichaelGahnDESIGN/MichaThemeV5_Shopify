@@ -1,5 +1,11 @@
 # Änderungen
 
+## [2.5.11] - 2026-12-15
+
+- Inhaltsseiten und Blog: ruhiges Lese-Layout mit großem Titel und angenehmer Zeilenlänge. Ab vier Zwischenüberschriften erscheint rechts die Liste „Auf dieser Seite“, die beim Lesen mitläuft (am Handy ausgeblendet). Tabellen lassen sich am Handy seitlich wischen.
+- Blog-Beiträge: Datum, Autor und Lesezeit unter dem Titel.
+- Fehlerseite 404: große Zahl, Suche, Hauptmenü als Pillen, „Zur Startseite“ und darunter lieferbare Artikel. Der Fehlercode für Suchmaschinen bleibt 404.
+
 ## [2.5.10] - 2026-12-15
 
 - Footer: Vertrauens-Hinweise jetzt oben im Footer als eine Zeile mit feinen Trennlinien und Haken statt einzelner Kästen. Spalten: Shopname mit Newsletter, Menü, Rechtliches, Versand. Links ruhig in Grau.

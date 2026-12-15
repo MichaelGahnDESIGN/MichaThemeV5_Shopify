@@ -619,7 +619,7 @@ a.mt-option__value:hover { border-color: var(--mt-text); color: var(--mt-text); 
   .mt-footer__bar { flex-direction: column-reverse; align-items: flex-start; border-top: 0; padding-bottom: 6rem; }
 }
 
-/* Inhaltsseiten 2.5.12 - Lese-Layout, Liste "Auf dieser Seite", 404 ohne Sackgasse. Keine Streifen, keine Karten */
+/* Inhaltsseiten 2.5.11 - Lese-Layout, Liste "Auf dieser Seite", 404 ohne Sackgasse. Keine Streifen, keine Karten */
 .mt-read { display: grid; grid-template-columns: minmax(0, 1fr); gap: 3rem; align-items: start; }
 .mt-read--toc { grid-template-columns: minmax(0, 1fr) 14rem; max-width: calc(70ch + 17rem); }
 .mt-read__main { max-width: 70ch; }
