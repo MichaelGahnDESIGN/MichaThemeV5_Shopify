@@ -135,13 +135,16 @@
     "privacy_hint": "Ihre Angaben verwenden wir nur zur Bearbeitung Ihrer Anfrage. Mehr dazu in der"
   },
   "not_found": {
-    "title": "Seite nicht gefunden",
-    "text": "Die Seite gibt es nicht (mehr). Vielleicht hilft die Suche.",
-    "back": "Zur Startseite"
+    "title": "Diese Seite gibt es nicht (mehr)",
+    "text": "Vielleicht wurde sie verschoben. Such einfach, was du brauchst, oder stöbere in den Kategorien.",
+    "back": "Zur Startseite",
+    "popular": "Beliebt gerade"
   },
   "blog": {
     "empty": "Noch keine Beiträge.",
-    "back": "Zurück zum Blog"
+    "back": "Zurück zum Blog",
+    "read_time": "{{ count }} Min. Lesezeit",
+    "on_this_page": "Auf dieser Seite"
   },
   "password": {
     "label": "Passwort",

@@ -1,20 +1,27 @@
-<article class="mt-container mt-page mt-article">
+{%- comment -%}Lesezeit: 200 Woerter pro Minute, mindestens 1{%- endcomment -%}
+{%- assign mt_words = article.content | strip_html | split: ' ' | size -%}
+{%- assign mt_min = mt_words | divided_by: 200 | plus: 1 -%}
+<div class="mt-container">
+<article class="mt-read mt-article">
+  <div class="mt-read__main">
   <header>
-    <h1>{{ article.title | escape }}</h1>
-    <p class="mt-card__vendor">
+    <h1 class="mt-read__title">{{ article.title | escape }}</h1>
+    <p class="mt-read__meta">
       <time datetime="{{ article.published_at | date: '%Y-%m-%d' }}">{{ article.published_at | date: format: 'date' }}</time>
-      {%- if article.author != blank %} · {{ article.author | escape }}{%- endif -%}
+      {%- if article.author != blank %} · {{ article.author | escape }}{%- endif %} · {{ 'blog.read_time' | t: count: mt_min }}
     </p>
   </header>
   {%- if article.image -%}
     {%- assign mt_alt = article.image.alt | default: '' -%}
-    <div class="mt-article__media">
+    <div class="mt-article__media mt-read__media">
       {{ article.image | image_url: width: 1400 | image_tag: widths: '600, 900, 1400', sizes: '(min-width: 64rem) 60rem, 100vw', loading: 'eager', alt: mt_alt }}
     </div>
   {%- endif -%}
-  <div class="mt-rte">{{ article.content }}</div>
-  <p><a href="{{ blog.url }}">{{ 'blog.back' | t }}</a></p>
+  <div class="mt-rte mt-prose" data-mt-prose data-mt-toc-label="{{ 'blog.on_this_page' | t | escape }}">{{ article.content }}</div>
+  <p class="mt-read__back"><a href="{{ blog.url }}">{{ 'blog.back' | t }}</a></p>
+  </div>
 </article>
+</div>
 
 {% schema %}
 {

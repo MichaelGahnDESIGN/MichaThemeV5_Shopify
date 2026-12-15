@@ -135,13 +135,16 @@
     "privacy_hint": "We only use your details to handle your request. More in the"
   },
   "not_found": {
-    "title": "Page not found",
-    "text": "This page does not exist (anymore). Maybe the search helps.",
-    "back": "Back to the home page"
+    "title": "This page does not exist (anymore)",
+    "text": "It may have moved. Search for what you need or browse the categories.",
+    "back": "Back to the home page",
+    "popular": "Popular right now"
   },
   "blog": {
     "empty": "No posts yet.",
-    "back": "Back to the blog"
+    "back": "Back to the blog",
+    "read_time": "{{ count }} min read",
+    "on_this_page": "On this page"
   },
   "password": {
     "label": "Password",

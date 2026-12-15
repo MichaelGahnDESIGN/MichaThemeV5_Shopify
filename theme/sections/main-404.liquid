@@ -1,12 +1,33 @@
+{%- comment -%}404 ohne Sackgasse: Suche, Hauptmenue als Pillen, beliebte Artikel. Shopify schickt den 404-Status selbst{%- endcomment -%}
 <div class="mt-container mt-page mt-404">
+  <p class="mt-404__num" aria-hidden="true">404</p>
   <h1>{{ 'not_found.title' | t }}</h1>
-  <p>{{ 'not_found.text' | t }}</p>
-  <form class="mt-search mt-search--page" action="{{ routes.search_url }}" method="get" role="search">
-    <label for="mt-search-404">{{ 'general.search' | t }}</label>
+  <p class="mt-404__text">{{ 'not_found.text' | t }}</p>
+  <form class="mt-search mt-search--page mt-404__search" action="{{ routes.search_url }}" method="get" role="search">
+    <label class="mt-visually-hidden" for="mt-search-404">{{ 'general.search' | t }}</label>
     <input type="search" id="mt-search-404" name="q" placeholder="{{ 'general.search_placeholder' | t }}">
     <button type="submit" class="mt-btn">{{ 'general.search' | t }}</button>
   </form>
-  <p><a class="mt-btn mt-btn--ghost" href="{{ routes.root_url }}">{{ 'not_found.back' | t }}</a></p>
+  {%- assign mt_menu = linklists['main-menu'] -%}
+  {%- if mt_menu.links.size > 0 -%}
+    <nav class="mt-404__cats" aria-label="{{ 'general.main_menu' | t }}">
+      <ul role="list">
+        {%- for link in mt_menu.links limit: 6 -%}<li><a href="{{ link.url }}">{{ link.title | escape }}</a></li>{%- endfor -%}
+      </ul>
+    </nav>
+  {%- endif -%}
+  <p><a class="mt-btn mt-btn--ghost mt-404__home" href="{{ routes.root_url }}">{{ 'not_found.back' | t }}</a></p>
+  {%- if collections.all.products_count > 0 -%}
+    <section class="mt-404__popular" aria-labelledby="mt-404-pop">
+      <h2 id="mt-404-pop">{{ 'not_found.popular' | t }}</h2>
+      <ul class="mt-grid" role="list">
+        {%- for product in collections.all.products limit: 4 -%}
+          {%- if product.available == false -%}{%- continue -%}{%- endif -%}
+          <li>{%- render 'mt-product-card', product: product -%}</li>
+        {%- endfor -%}
+      </ul>
+    </section>
+  {%- endif -%}
 </div>
 
 {% schema %}

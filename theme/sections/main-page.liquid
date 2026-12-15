@@ -1,6 +1,11 @@
-<div class="mt-container mt-page">
-  <h1>{{ page.title | escape }}</h1>
-  <div class="mt-rte">{{ page.content }}</div>
+{%- comment -%}Lese-Layout: Brotkrumen kommen aus theme.liquid, ab 4 Zwischenueberschriften baut mt-shopify.js die Liste "Auf dieser Seite"{%- endcomment -%}
+<div class="mt-container">
+  <article class="mt-read">
+    <div class="mt-read__main">
+      <h1 class="mt-read__title">{{ page.title | escape }}</h1>
+      <div class="mt-rte mt-prose" data-mt-prose data-mt-toc-label="{{ 'blog.on_this_page' | t | escape }}">{{ page.content }}</div>
+    </div>
+  </article>
 </div>
 
 {% schema %}
