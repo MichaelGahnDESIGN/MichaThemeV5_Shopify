@@ -102,6 +102,15 @@
                 },
                 "heading": {
                     "label": "Überschrift (optional)"
+                },
+                "layout": {
+                    "label": "Darstellung",
+                    "options__1": {
+                        "label": "Schmale Leiste"
+                    },
+                    "options__2": {
+                        "label": "Kästen"
+                    }
                 }
             },
             "blocks": {
@@ -141,6 +150,15 @@
                 },
                 "columns": {
                     "label": "Spalten auf dem Desktop"
+                },
+                "shape": {
+                    "label": "Form",
+                    "options__1": {
+                        "label": "Rund"
+                    },
+                    "options__2": {
+                        "label": "Kacheln"
+                    }
                 }
             },
             "blocks": {
@@ -799,6 +817,14 @@
                     "options__2": {
                         "label": "Ausblenden"
                     }
+                },
+                "mt_card_stock": {
+                    "label": "Lieferstatus auf Produktkarten",
+                    "info": "Zeigt „Lieferbar“, wenn das Produkt verfügbar ist."
+                },
+                "mt_card_delivery": {
+                    "label": "Lieferzeit-Text (optional)",
+                    "info": "Nur eintragen, was für alle Produkte stimmt, z. B. „Lieferzeit 1–3 Werktage“. Leer lassen = kein Text."
                 }
             }
         },

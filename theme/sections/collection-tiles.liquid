@@ -1,5 +1,5 @@
 {% comment %}Kategorie-Kacheln - Bild aus Kategorie, sonst erstes Produktbild, sonst Platzhalter. Feste Ratio gegen Layout-Shift{% endcomment %}
-<section class="mt-section mt-tiles" aria-labelledby="mt-tiles-{{ section.id }}" style="--mt-tiles-cols: {{ section.settings.columns }};">
+<section class="mt-section mt-tiles{% if section.settings.shape != 'square' %} mt-tiles--round{% endif %}"aria-labelledby="mt-tiles-{{ section.id }}" style="--mt-tiles-cols: {{ section.settings.columns }};">
   <h2 id="mt-tiles-{{ section.id }}">{{ section.settings.heading | escape }}</h2>
   <ul class="mt-tiles__grid" role="list">
     {%- for block in section.blocks -%}
@@ -25,6 +25,12 @@
   "name": "t:sections.collection_tiles.name",
   "settings": [
     { "type": "text", "id": "heading", "label": "t:sections.collection_tiles.settings.heading.label", "default": "Kategorien" },
+    { "type": "select", "id": "shape", "label": "t:sections.collection_tiles.settings.shape.label", "default": "round",
+      "options": [
+        { "value": "round", "label": "t:sections.collection_tiles.settings.shape.options__1.label" },
+        { "value": "square", "label": "t:sections.collection_tiles.settings.shape.options__2.label" }
+      ]
+    },
     { "type": "range", "id": "columns", "min": 2, "max": 4, "step": 1, "default": 3, "label": "t:sections.collection_tiles.settings.columns.label" }
   ],
   "blocks": [

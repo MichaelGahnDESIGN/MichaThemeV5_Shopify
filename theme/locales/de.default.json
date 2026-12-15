@@ -58,7 +58,8 @@
         "gpsr_manufacturer": "Hersteller",
         "gpsr_responsible": "Verantwortliche Person in der EU",
         "gpsr_contact": "Kontakt",
-        "gpsr_safety": "Sicherheitshinweise"
+        "gpsr_safety": "Sicherheitshinweise",
+        "in_stock": "Lieferbar"
     },
     "collection": {
         "filter": "Filter und Sortierung",

@@ -1,5 +1,12 @@
 # Änderungen
 
+## [2.5.4] - 2026-12-15
+
+- Startseite: Die Vorteile stehen als schmale Leiste direkt unter dem Kopf. Die alte Darstellung mit Kästen ist im Abschnitt einstellbar.
+- Kategorien auf der Startseite sind jetzt rund. Am Handy kann man sie seitlich wischen. Die alten Kacheln sind im Abschnitt einstellbar.
+- Produktkarten zeigen „Lieferbar“, wenn das Produkt verfügbar ist. Einen eigenen Lieferzeit-Text kannst du unter „Kategorie und Listing“ eintragen. Ohne Eintrag erscheint keiner.
+- Das Herz für die Merkliste sitzt unten rechts im Bild. Die Preise stehen auf allen Karten auf einer Linie.
+
 ## [2.5.3] - 2026-12-14
 
 - Neuer Kopfbereich wie bei JTL, WooCommerce und Shopware: ruhiges Menü (die aktive Seite ist fett), große Suche mit grauer Fläche.

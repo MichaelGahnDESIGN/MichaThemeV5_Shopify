@@ -40,8 +40,8 @@
     }
   },
   "order": [
-    "hero",
     "usp",
+    "hero",
     "featured",
     "tiles",
     "about",

@@ -2,7 +2,7 @@
     {
         "name": "theme_info",
         "theme_name": "MichaThemeV5",
-        "theme_version": "2.5.3",
+        "theme_version": "2.5.4",
         "theme_author": "Michael Gahn DESIGN",
         "theme_documentation_url": "https://theme.michael-gahn.de",
         "theme_support_url": "https://theme.michael-gahn.de"
@@ -787,6 +787,19 @@
                     }
                 ],
                 "default": "mark"
+            },
+            {
+                "type": "checkbox",
+                "id": "mt_card_stock",
+                "label": "t:settings_schema.mt_listing.settings.mt_card_stock.label",
+                "info": "t:settings_schema.mt_listing.settings.mt_card_stock.info",
+                "default": true
+            },
+            {
+                "type": "text",
+                "id": "mt_card_delivery",
+                "label": "t:settings_schema.mt_listing.settings.mt_card_delivery.label",
+                "info": "t:settings_schema.mt_listing.settings.mt_card_delivery.info"
             },
             {
                 "type": "header",
