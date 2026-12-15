@@ -1,5 +1,12 @@
 # Änderungen
 
+## [2.5.8] - 2026-12-15
+
+- Warenkorb: Artikel als ruhige Liste statt Tabelle, Summe rechts auf ruhiger Fläche (bleibt beim Scrollen stehen), „Zur Kasse“ in Textfarbe.
+- Menge als runde Pille mit − und +, der Warenkorb aktualisiert sich dabei selbst. Ohne JavaScript bleibt „Warenkorb aktualisieren“ wie bisher.
+- „Entfernen“ als runder Knopf, Anmerkung zur Bestellung aufklappbar, Gewährleistungs-Hinweis ruhig ohne Rahmen.
+- Am Handy ein fester Kassen-Streifen unten, der verschwindet, sobald der echte Knopf zu sehen ist. Leerer Warenkorb als ruhiger Kasten.
+
 ## [2.5.7] - 2026-12-15
 
 - Kategorieseite: großer Titel mit Anzahl daneben, aktive Filter als kleine Chips zum Entfernen und „Alle zurücksetzen“.

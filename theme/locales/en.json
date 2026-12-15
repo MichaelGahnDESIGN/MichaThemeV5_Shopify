@@ -102,7 +102,9 @@
     "update": "Update cart",
     "checkout": "Check out",
     "empty": "Your cart is empty.",
-    "continue": "Continue shopping"
+    "continue": "Continue shopping",
+    "decrease": "Decrease quantity",
+    "increase": "Increase quantity"
   },
   "search": {
     "title": "Search",

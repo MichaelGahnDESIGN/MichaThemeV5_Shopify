@@ -2,7 +2,7 @@
 
 Ein Theme für deinen Shopify-Shop von Michael Gahn DESIGN. Es hat einen Hell- und Dunkelmodus, viele Einstellungen und lokale Schriften (kein Google Fonts, kein CDN).
 
-**Status: Fertige Version 2.5.7.**
+**Status: Fertige Version 2.5.8.**
 Ab 2.1.1 haben alle Produkte von Michael Gahn DESIGN dieselbe Versionsnummer (WordPress, JTL-Shop, Shopware, Shopify). 2.1.1 ist keine Vorabversion mehr.
 
 Gut zu wissen:
@@ -24,8 +24,8 @@ Gut zu wissen:
 ## Theme installieren (Schritt für Schritt)
 
 1. Öffne die Seite [Releases](https://github.com/MichaelGahnDESIGN/MichaThemeV5_Shopify/releases).
-2. Lade die Datei `MichaThemeV5_Shopify-2.5.7.zip` herunter. Entpacke sie nicht.
-3. Lade zum Prüfen auch `MichaThemeV5_Shopify-2.5.7.zip.sha256` herunter. Auf dem Mac gibst du im Terminal `shasum -a 256 -c MichaThemeV5_Shopify-2.5.7.zip.sha256` ein. Es muss `OK` erscheinen.
+2. Lade die Datei `MichaThemeV5_Shopify-2.5.8.zip` herunter. Entpacke sie nicht.
+3. Lade zum Prüfen auch `MichaThemeV5_Shopify-2.5.8.zip.sha256` herunter. Auf dem Mac gibst du im Terminal `shasum -a 256 -c MichaThemeV5_Shopify-2.5.8.zip.sha256` ein. Es muss `OK` erscheinen.
 4. Gehe in deinem Shopify-Admin zu **Onlineshop → Themes**.
 5. Klicke auf **Theme hinzufügen → ZIP-Datei hochladen** und wähle die ZIP-Datei.
 6. Warte, bis das Theme hochgeladen ist. Klicke dann auf **Anpassen**, um es zuerst anzusehen.
@@ -168,7 +168,7 @@ Die App speichert nur Shop-ID, Kunden-ID, Nachricht, Ereignisquelle und Lesestat
 
 - Prüfen: `node scripts/check-release.mjs` (Ordner, JSON, Versionen, Lizenzdatei, Zugangsdaten).
 - Theme Check von Shopify (offline, ohne Anmeldung): `npm install --no-save --no-package-lock @shopify/theme-check-node@3.31.0`, dann `node scripts/theme-check.mjs`.
-- ZIP bauen: `bash scripts/build-release.sh` (legt `dist/MichaThemeV5_Shopify-2.5.7.zip` und die `.sha256`-Datei an).
+- ZIP bauen: `bash scripts/build-release.sh` (legt `dist/MichaThemeV5_Shopify-2.5.8.zip` und die `.sha256`-Datei an).
 - Das ZIP enthält nur den Inhalt von `theme/`, direkt im ZIP-Stamm (so erwartet es Shopify).
 - Jede Datei mit der Version muss gleich sein: `theme/config/settings_schema.json` (`theme_version`), `release-manifest.json`, `michatheme-v5-app/package.json`, dieses README und `CHANGELOG.md`.
 - Das ganze Theme wird in der privaten Plattform erzeugt (auch die Glocke). Änderungen am Theme gehören dorthin, nicht von Hand in `theme/`. Bauen: `php bin/build-themes.php shopify <dieses Repo>/theme --version=<Version>` im Plattform-Repo. Danach hier `theme/` ersetzen und prüfen.

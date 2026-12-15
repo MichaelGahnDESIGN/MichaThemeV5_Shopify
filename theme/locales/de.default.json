@@ -102,7 +102,9 @@
     "update": "Warenkorb aktualisieren",
     "checkout": "Zur Kasse",
     "empty": "Ihr Warenkorb ist leer.",
-    "continue": "Weiter einkaufen"
+    "continue": "Weiter einkaufen",
+    "decrease": "Menge verringern",
+    "increase": "Menge erhöhen"
   },
   "search": {
     "title": "Suche",

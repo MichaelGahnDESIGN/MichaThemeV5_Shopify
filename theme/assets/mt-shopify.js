@@ -250,6 +250,37 @@
     }
   }
 
+  // Warenkorb: -/+ an der Menge, Aenderung schickt das Formular ab (ohne JS bleibt Aktualisieren-Knopf)
+  function setupCart() {
+    var form = document.getElementById('mt-cart-form');
+    if (!form) { return; }
+    var upd = form.querySelector('[data-mt-cart-update]');
+    var send = function () {
+      if (form.requestSubmit && upd) { form.requestSubmit(upd); } else if (upd) { upd.click(); }
+    };
+    form.querySelectorAll('[data-mt-qty]').forEach(function (box) {
+      var input = box.querySelector('input');
+      box.querySelectorAll('[data-mt-qty-step]').forEach(function (b) {
+        b.hidden = false;
+        b.addEventListener('click', function () {
+          var v = Math.max(0, (parseInt(input.value, 10) || 0) + parseInt(b.getAttribute('data-mt-qty-step'), 10));
+          input.value = v;
+          send();
+        });
+      });
+      input.addEventListener('change', send);
+    });
+    if (upd) { upd.hidden = true; }
+    // Handy-Streifen weg, sobald der echte Kasse-Knopf im Bild ist
+    var bar = document.querySelector('[data-mt-cart-bar]');
+    var real = form.querySelector('[data-mt-cart-proceed]');
+    if (bar && real && 'IntersectionObserver' in window) {
+      new IntersectionObserver(function (e) {
+        bar.classList.toggle('is-away', e[e.length - 1].isIntersecting);
+      }).observe(real);
+    }
+  }
+
   setupHeaderHeight();
   setupNav();
   setupTabs();
@@ -258,4 +289,5 @@
   setupBuybox();
   setupFiltersBox();
   setupGallery();
+  setupCart();
 })();
