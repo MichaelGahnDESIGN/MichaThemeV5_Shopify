@@ -59,7 +59,7 @@ Das Theme sieht jetzt ruhiger und moderner aus. Es soll den anderen MichaThemeV5
 
 ## Was das Theme in Shopify nicht steuert
 
-- Die **Kasse**, die **Danke-Seite**, der Bestellstatus und die **neuen Kundenkonten** gehören Shopify. Das Theme kann ihr Aussehen nicht ändern. Nach unserem Kenntnisstand stellst du sie im Shopify-Admin unter **Einstellungen → Kasse → Anpassen** ein (Logo, Farben, Ecken). Was dort möglich ist, hängt von deinem Tarif ab. Das haben wir nicht in einem Shop geprüft.
+- Die **Kasse**, die **Danke-Seite**, der Bestellstatus und die **neuen Kundenkonten** gehören Shopify. Das Theme kann ihr Aussehen nicht ändern. Nach unserem Kenntnisstand stellst du sie im Shopify-Admin unter **Einstellungen → Kasse → Anpassen** ein (Logo, Farben, Ecken). Was dort möglich ist, hängt von deinem Tarif ab. Empfohlene Werte passend zum Theme stehen in der Anleitung [Kasse anpassen](docs/kasse-anpassen.md).
 - Tipp: Nimm dort dasselbe Rot und dasselbe Logo wie im Theme, dann sieht es zusammenpassend aus.
 - Den Text des Bestell-Buttons legt Shopify fest. Prüfe in einer Test-Bestellung, dass er eindeutig „zahlungspflichtig“ ist.
 
