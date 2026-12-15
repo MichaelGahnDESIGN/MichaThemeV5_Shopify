@@ -13,10 +13,14 @@
       <div class="mt-listing__body">
         {%- if search.filters != empty -%}
           <aside class="mt-listing__filters" aria-label="{{ 'collection.filter' | t | escape }}">
-            {%- render 'mt-filters', results: search, form_id: 'mt-filters-search' -%}
+            <details class="mt-filters-box" data-mt-filters-box>
+              <summary class="mt-btn mt-btn--ghost mt-filters-box__toggle">{{ 'collection.filter' | t }}</summary>
+              {%- render 'mt-filters', results: search, form_id: 'mt-filters-search' -%}
+            </details>
           </aside>
         {%- endif -%}
         <div class="mt-listing__results">
+          {%- render 'mt-active-filters', results: search -%}
           <ul class="mt-grid" role="list">
             {%- for item in search.results -%}
               {%- if settings.mt_soldout_display == 'hide' and item.object_type == 'product' and item.available == false -%}{%- continue -%}{%- endif -%}

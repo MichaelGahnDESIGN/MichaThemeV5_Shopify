@@ -1,0 +1,22 @@
+{% comment %}Aktive Filter als Chips zum Entfernen + "Alle zurücksetzen". Parameter: results (collection oder search).{% endcomment %}
+{%- assign mt_reset = results.url | default: request.path -%}
+{%- if results.terms != blank -%}{%- assign mt_q = results.terms | url_encode -%}{%- assign mt_reset = mt_reset | append: '?q=' | append: mt_q -%}{%- endif -%}
+{%- capture mt_chips -%}
+  {%- for filter in results.filters -%}
+    {%- for value in filter.active_values -%}
+      <li><a class="mt-chip" href="{{ value.url_to_remove }}" aria-label="{{ 'collection.remove_filter' | t: name: value.label | escape }}">{{ value.label | escape }}<span aria-hidden="true">×</span></a></li>
+    {%- endfor -%}
+    {%- if filter.type == 'price_range' -%}
+      {%- if filter.min_value.value or filter.max_value.value -%}
+        {%- capture mt_price -%}{{ filter.min_value.value | default: 0 | money }} – {{ filter.max_value.value | default: filter.range_max | money }}{%- endcapture -%}
+        <li><a class="mt-chip" href="{{ filter.url_to_remove }}" aria-label="{{ 'collection.remove_filter' | t: name: mt_price | escape }}">{{ mt_price }}<span aria-hidden="true">×</span></a></li>
+      {%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- if mt_chips != blank -%}
+  <ul class="mt-active-filters" role="list">
+    {{ mt_chips }}
+    <li><a class="mt-active-filters__reset" href="{{ mt_reset }}">{{ 'collection.reset_all' | t }}</a></li>
+  </ul>
+{%- endif -%}

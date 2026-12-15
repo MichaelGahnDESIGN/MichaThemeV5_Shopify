@@ -1,192 +1,194 @@
 {
-    "general": {
-        "error": "Error:",
-        "skip_to_content": "Skip to content",
-        "menu": "Menu",
-        "main_menu": "Main menu",
-        "search": "Search",
-        "search_placeholder": "What are you looking for?",
-        "account": "Account",
-        "cart": "Cart",
-        "cart_count": {
-            "one": "{{ count }} item",
-            "other": "{{ count }} items"
-        },
-        "mode_toggle": "Change color mode",
-        "mode_system": "Like the device",
-        "mode_light": "Light",
-        "mode_dark": "Dark",
-        "mode_label": "Color mode: %s. Click to change.",
-        "text_size": "Text size",
-        "text_smaller": "Smaller text",
-        "text_larger": "Larger text",
-        "pagination": "Pages",
-        "previous": "Previous",
-        "next": "Next",
-        "page_n": "Page {{ n }}",
-        "breadcrumbs": "Breadcrumb navigation",
-        "home": "Home",
-        "fav_add": "Add to favorites: %s",
-        "fav_remove": "Remove from favorites: %s",
-        "fav_title": "Favorites",
-        "fav_count": "Favorites, %s items",
-        "fav_count_one": "Favorites, %s item"
+  "general": {
+    "error": "Error:",
+    "skip_to_content": "Skip to content",
+    "menu": "Menu",
+    "main_menu": "Main menu",
+    "search": "Search",
+    "search_placeholder": "What are you looking for?",
+    "account": "Account",
+    "cart": "Cart",
+    "cart_count": {
+      "one": "{{ count }} item",
+      "other": "{{ count }} items"
     },
-    "price": {
-        "regular": "Regular price",
-        "sale": "Sale price",
-        "unit_price": "Unit price",
-        "shipping_link": "Shipping costs",
-        "from_html": "from {{ price }}",
-        "shipping_suffix": ", plus shipping",
-        "lowest_30": "Lowest price of the last 30 days",
-        "lowest_missing": "Only visible in the theme editor: the lowest price of the last 30 days is missing for this strike-through price (metafield mt.lowest_price_30)."
+    "mode_toggle": "Change color mode",
+    "mode_system": "Like the device",
+    "mode_light": "Light",
+    "mode_dark": "Dark",
+    "mode_label": "Color mode: %s. Click to change.",
+    "text_size": "Text size",
+    "text_smaller": "Smaller text",
+    "text_larger": "Larger text",
+    "pagination": "Pages",
+    "previous": "Previous",
+    "next": "Next",
+    "page_n": "Page {{ n }}",
+    "breadcrumbs": "Breadcrumb navigation",
+    "home": "Home",
+    "fav_add": "Add to favorites: %s",
+    "fav_remove": "Remove from favorites: %s",
+    "fav_title": "Favorites",
+    "fav_count": "Favorites, %s items",
+    "fav_count_one": "Favorites, %s item"
+  },
+  "price": {
+    "regular": "Regular price",
+    "sale": "Sale price",
+    "unit_price": "Unit price",
+    "shipping_link": "Shipping costs",
+    "from_html": "from {{ price }}",
+    "shipping_suffix": ", plus shipping",
+    "lowest_30": "Lowest price of the last 30 days",
+    "lowest_missing": "Only visible in the theme editor: the lowest price of the last 30 days is missing for this strike-through price (metafield mt.lowest_price_30)."
+  },
+  "products": {
+    "add_to_cart": "Add to cart",
+    "sold_out": "Sold out",
+    "sale": "Sale",
+    "variant": "Variant",
+    "choose_variant": "Show variant",
+    "quantity": "Quantity",
+    "description": "Description",
+    "shipping_returns": "Shipping and returns",
+    "gallery": "Product images",
+    "media_n": "Image {{ n }} of {{ count }}",
+    "media_prev": "Previous image",
+    "media_next": "Next image",
+    "unavailable": "Currently not available",
+    "gpsr_title": "Product safety",
+    "gpsr_manufacturer": "Manufacturer",
+    "gpsr_responsible": "Responsible person in the EU",
+    "gpsr_contact": "Contact",
+    "gpsr_safety": "Safety information",
+    "in_stock": "In stock",
+    "option_unavailable": "unavailable",
+    "price_each": "Price",
+    "shipping": "Shipping",
+    "shipping_at_checkout": "calculated at checkout",
+    "total": "Total",
+    "delivery_label": "Delivery",
+    "delivery_prefix": "estimated"
+  },
+  "collection": {
+    "filter": "Filter and sort",
+    "apply": "Apply",
+    "reset": "Reset",
+    "sort_by": "Sort by",
+    "price_from": "Price from",
+    "price_to": "to",
+    "products_count": {
+      "one": "{{ count }} product",
+      "other": "{{ count }} products"
     },
-    "products": {
-        "add_to_cart": "Add to cart",
-        "sold_out": "Sold out",
-        "sale": "Sale",
-        "variant": "Variant",
-        "choose_variant": "Show variant",
-        "quantity": "Quantity",
-        "description": "Description",
-        "shipping_returns": "Shipping and returns",
-        "gallery": "Product images",
-        "media_n": "Image {{ n }} of {{ count }}",
-        "media_prev": "Previous image",
-        "media_next": "Next image",
-        "unavailable": "Currently not available",
-        "gpsr_title": "Product safety",
-        "gpsr_manufacturer": "Manufacturer",
-        "gpsr_responsible": "Responsible person in the EU",
-        "gpsr_contact": "Contact",
-        "gpsr_safety": "Safety information",
-        "in_stock": "In stock",
-        "option_unavailable": "unavailable",
-        "price_each": "Price",
-        "shipping": "Shipping",
-        "shipping_at_checkout": "calculated at checkout",
-        "total": "Total",
-        "delivery_label": "Delivery",
-        "delivery_prefix": "estimated"
+    "empty": "There are no products here yet.",
+    "view_all": "View all",
+    "all_title": "Collections",
+    "remove_filter": "Remove filter {{ name }}",
+    "reset_all": "Clear all"
+  },
+  "cart": {
+    "title": "Cart",
+    "product": "Product",
+    "quantity": "Quantity",
+    "quantity_for": "Quantity for {{ title }}",
+    "total": "Total",
+    "remove": "Remove",
+    "note": "Order note",
+    "subtotal": "Subtotal",
+    "taxes_included": "incl. VAT",
+    "taxes_excluded": "plus VAT",
+    "shipping_at_checkout": "Shipping is calculated at checkout.",
+    "update": "Update cart",
+    "checkout": "Check out",
+    "empty": "Your cart is empty.",
+    "continue": "Continue shopping"
+  },
+  "search": {
+    "title": "Search",
+    "results_count": {
+      "one": "{{ count }} result for “{{ terms }}”",
+      "other": "{{ count }} results for “{{ terms }}”"
     },
-    "collection": {
-        "filter": "Filter and sort",
-        "apply": "Apply",
-        "reset": "Reset",
-        "sort_by": "Sort by",
-        "price_from": "Price from",
-        "price_to": "to",
-        "products_count": {
-            "one": "{{ count }} product",
-            "other": "{{ count }} products"
-        },
-        "empty": "There are no products here yet.",
-        "view_all": "View all",
-        "all_title": "Collections"
-    },
-    "cart": {
-        "title": "Cart",
-        "product": "Product",
-        "quantity": "Quantity",
-        "quantity_for": "Quantity for {{ title }}",
-        "total": "Total",
-        "remove": "Remove",
-        "note": "Order note",
-        "subtotal": "Subtotal",
-        "taxes_included": "incl. VAT",
-        "taxes_excluded": "plus VAT",
-        "shipping_at_checkout": "Shipping is calculated at checkout.",
-        "update": "Update cart",
-        "checkout": "Check out",
-        "empty": "Your cart is empty.",
-        "continue": "Continue shopping"
-    },
-    "search": {
-        "title": "Search",
-        "results_count": {
-            "one": "{{ count }} result for “{{ terms }}”",
-            "other": "{{ count }} results for “{{ terms }}”"
-        },
-        "no_results": "No results. Please try another term."
-    },
-    "footer": {
-        "trust_label": "Our promises",
-        "legal_label": "Legal",
-        "payment_label": "Payment methods",
-        "consent": "Cookie settings",
-        "legal_hint": "Only visible in the theme editor: legal pages are missing (e.g. privacy, returns, shipping). Please add them under Settings > Policies, as well as legal notice and terms. Technical note, no legal advice.",
-        "withdrawal": "Withdraw from contract",
-        "accessibility": "Accessibility",
-        "shipping_label": "Shipping",
-        "mode_name": "Color mode"
-    },
-    "contact": {
-        "name": "Name",
-        "email": "Email",
-        "phone": "Phone",
-        "message": "Message",
-        "send": "Send",
-        "success": "Thank you! Your message has been sent.",
-        "privacy_hint": "We only use your details to handle your request. More in the"
-    },
-    "not_found": {
-        "title": "Page not found",
-        "text": "This page does not exist (anymore). Maybe the search helps.",
-        "back": "Back to the home page"
-    },
-    "blog": {
-        "empty": "No posts yet.",
-        "back": "Back to the blog"
-    },
-    "password": {
-        "label": "Password",
-        "submit": "Enter shop"
-    },
-    "gift_card": {
-        "title": "Gift card",
-        "code_label": "Gift card code",
-        "disabled": "This gift card is no longer valid.",
-        "expires_on": "Valid until {{ date }}",
-        "shop_link": "Go to the shop"
-    },
-    "date_formats": {
-        "date": "%B %d, %Y"
-    },
-    "newsletter": {
-        "email": "Email address",
-        "submit": "Subscribe",
-        "success": "Thank you! Please confirm your subscription via the link in the email if we send you one.",
-        "note": "Unsubscribe at any time via the link in every email."
-    },
-    "video": {
-        "consent": "Playing the video transfers data to {{ provider }}. The video is only loaded after your click.",
-        "load": "Load video from {{ provider }}",
-        "needs_js": "JavaScript is required to play the video.",
-        "missing": "Only visible in the theme editor: please enter a YouTube or Vimeo address."
-    },
-    "notifications": {
-        "label": "Notifications",
-        "label_unread": "Notifications, %s unread",
-        "title": "Notifications",
-        "empty": "No new notifications.",
-        "editor_hint": "Only visible in the theme editor: The MichaThemeV5 app does not answer at the configured path. Visitors do not see the bell then.",
-        "read_all": "Mark all read",
-        "hide_read": "Hide read",
-        "hide": "Hide",
-        "hide_label": "Hide message: %s",
-        "show_all": "Show all",
-        "show_all_count": "Show all (%s)",
-        "all_title": "All notifications",
-        "close": "Close window",
-        "state_new": "New",
-        "state_read": "Read",
-        "open_link": "View",
-        "done_read": "All messages are read.",
-        "done_hidden": "%s read messages hidden.",
-        "error": "That did not work. Please try again."
-    },
-    "sections_text": {
-        "usp_label": "Our advantages"
-    }
+    "no_results": "No results. Please try another term."
+  },
+  "footer": {
+    "trust_label": "Our promises",
+    "legal_label": "Legal",
+    "payment_label": "Payment methods",
+    "consent": "Cookie settings",
+    "legal_hint": "Only visible in the theme editor: legal pages are missing (e.g. privacy, returns, shipping). Please add them under Settings > Policies, as well as legal notice and terms. Technical note, no legal advice.",
+    "withdrawal": "Withdraw from contract",
+    "accessibility": "Accessibility",
+    "shipping_label": "Shipping",
+    "mode_name": "Color mode"
+  },
+  "contact": {
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "send": "Send",
+    "success": "Thank you! Your message has been sent.",
+    "privacy_hint": "We only use your details to handle your request. More in the"
+  },
+  "not_found": {
+    "title": "Page not found",
+    "text": "This page does not exist (anymore). Maybe the search helps.",
+    "back": "Back to the home page"
+  },
+  "blog": {
+    "empty": "No posts yet.",
+    "back": "Back to the blog"
+  },
+  "password": {
+    "label": "Password",
+    "submit": "Enter shop"
+  },
+  "gift_card": {
+    "title": "Gift card",
+    "code_label": "Gift card code",
+    "disabled": "This gift card is no longer valid.",
+    "expires_on": "Valid until {{ date }}",
+    "shop_link": "Go to the shop"
+  },
+  "date_formats": {
+    "date": "%B %d, %Y"
+  },
+  "newsletter": {
+    "email": "Email address",
+    "submit": "Subscribe",
+    "success": "Thank you! Please confirm your subscription via the link in the email if we send you one.",
+    "note": "Unsubscribe at any time via the link in every email."
+  },
+  "video": {
+    "consent": "Playing the video transfers data to {{ provider }}. The video is only loaded after your click.",
+    "load": "Load video from {{ provider }}",
+    "needs_js": "JavaScript is required to play the video.",
+    "missing": "Only visible in the theme editor: please enter a YouTube or Vimeo address."
+  },
+  "notifications": {
+    "label": "Notifications",
+    "label_unread": "Notifications, %s unread",
+    "title": "Notifications",
+    "empty": "No new notifications.",
+    "editor_hint": "Only visible in the theme editor: The MichaThemeV5 app does not answer at the configured path. Visitors do not see the bell then.",
+    "read_all": "Mark all read",
+    "hide_read": "Hide read",
+    "hide": "Hide",
+    "hide_label": "Hide message: %s",
+    "show_all": "Show all",
+    "show_all_count": "Show all (%s)",
+    "all_title": "All notifications",
+    "close": "Close window",
+    "state_new": "New",
+    "state_read": "Read",
+    "open_link": "View",
+    "done_read": "All messages are read.",
+    "done_hidden": "%s read messages hidden.",
+    "error": "That did not work. Please try again."
+  },
+  "sections_text": {
+    "usp_label": "Our advantages"
+  }
 }

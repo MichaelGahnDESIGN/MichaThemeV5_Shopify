@@ -1,192 +1,194 @@
 {
-    "general": {
-        "error": "Fehler:",
-        "skip_to_content": "Zum Inhalt springen",
-        "menu": "Menü",
-        "main_menu": "Hauptmenü",
-        "search": "Suchen",
-        "search_placeholder": "Wonach suchen Sie?",
-        "account": "Kundenkonto",
-        "cart": "Warenkorb",
-        "cart_count": {
-            "one": "{{ count }} Artikel",
-            "other": "{{ count }} Artikel"
-        },
-        "mode_toggle": "Farbmodus wechseln",
-        "mode_system": "Wie das Gerät",
-        "mode_light": "Hell",
-        "mode_dark": "Dunkel",
-        "mode_label": "Farbmodus: %s. Zum Wechseln klicken.",
-        "text_size": "Textgröße",
-        "text_smaller": "Text kleiner",
-        "text_larger": "Text größer",
-        "pagination": "Seiten",
-        "previous": "Zurück",
-        "next": "Weiter",
-        "page_n": "Seite {{ n }}",
-        "breadcrumbs": "Brotkrümelnavigation",
-        "home": "Startseite",
-        "fav_add": "Zu Favoriten hinzufügen: %s",
-        "fav_remove": "Aus Favoriten entfernen: %s",
-        "fav_title": "Favoriten",
-        "fav_count": "Favoriten, %s Einträge",
-        "fav_count_one": "Favoriten, %s Eintrag"
+  "general": {
+    "error": "Fehler:",
+    "skip_to_content": "Zum Inhalt springen",
+    "menu": "Menü",
+    "main_menu": "Hauptmenü",
+    "search": "Suchen",
+    "search_placeholder": "Wonach suchen Sie?",
+    "account": "Kundenkonto",
+    "cart": "Warenkorb",
+    "cart_count": {
+      "one": "{{ count }} Artikel",
+      "other": "{{ count }} Artikel"
     },
-    "price": {
-        "regular": "Regulärer Preis",
-        "sale": "Angebotspreis",
-        "unit_price": "Grundpreis",
-        "shipping_link": "Versandkosten",
-        "from_html": "ab {{ price }}",
-        "shipping_suffix": ", zzgl. Versand",
-        "lowest_30": "Niedrigster Preis der letzten 30 Tage",
-        "lowest_missing": "Nur im Theme-Editor sichtbar: Für diesen Streichpreis fehlt der niedrigste Preis der letzten 30 Tage (Metafeld mt.lowest_price_30)."
+    "mode_toggle": "Farbmodus wechseln",
+    "mode_system": "Wie das Gerät",
+    "mode_light": "Hell",
+    "mode_dark": "Dunkel",
+    "mode_label": "Farbmodus: %s. Zum Wechseln klicken.",
+    "text_size": "Textgröße",
+    "text_smaller": "Text kleiner",
+    "text_larger": "Text größer",
+    "pagination": "Seiten",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "page_n": "Seite {{ n }}",
+    "breadcrumbs": "Brotkrümelnavigation",
+    "home": "Startseite",
+    "fav_add": "Zu Favoriten hinzufügen: %s",
+    "fav_remove": "Aus Favoriten entfernen: %s",
+    "fav_title": "Favoriten",
+    "fav_count": "Favoriten, %s Einträge",
+    "fav_count_one": "Favoriten, %s Eintrag"
+  },
+  "price": {
+    "regular": "Regulärer Preis",
+    "sale": "Angebotspreis",
+    "unit_price": "Grundpreis",
+    "shipping_link": "Versandkosten",
+    "from_html": "ab {{ price }}",
+    "shipping_suffix": ", zzgl. Versand",
+    "lowest_30": "Niedrigster Preis der letzten 30 Tage",
+    "lowest_missing": "Nur im Theme-Editor sichtbar: Für diesen Streichpreis fehlt der niedrigste Preis der letzten 30 Tage (Metafeld mt.lowest_price_30)."
+  },
+  "products": {
+    "add_to_cart": "In den Warenkorb",
+    "sold_out": "Ausverkauft",
+    "sale": "Sonderpreis",
+    "variant": "Variante",
+    "choose_variant": "Variante anzeigen",
+    "quantity": "Menge",
+    "description": "Beschreibung",
+    "shipping_returns": "Versand und Rückgabe",
+    "gallery": "Produktbilder",
+    "media_n": "Bild {{ n }} von {{ count }}",
+    "media_prev": "Vorheriges Bild",
+    "media_next": "Nächstes Bild",
+    "unavailable": "Derzeit nicht lieferbar",
+    "gpsr_title": "Produktsicherheit",
+    "gpsr_manufacturer": "Hersteller",
+    "gpsr_responsible": "Verantwortliche Person in der EU",
+    "gpsr_contact": "Kontakt",
+    "gpsr_safety": "Sicherheitshinweise",
+    "in_stock": "Lieferbar",
+    "option_unavailable": "nicht lieferbar",
+    "price_each": "Preis",
+    "shipping": "Versand",
+    "shipping_at_checkout": "an der Kasse berechnet",
+    "total": "Gesamt",
+    "delivery_label": "Liefertermin",
+    "delivery_prefix": "voraussichtlich"
+  },
+  "collection": {
+    "filter": "Filter und Sortierung",
+    "apply": "Anwenden",
+    "reset": "Zurücksetzen",
+    "sort_by": "Sortieren nach",
+    "price_from": "Preis von",
+    "price_to": "bis",
+    "products_count": {
+      "one": "{{ count }} Produkt",
+      "other": "{{ count }} Produkte"
     },
-    "products": {
-        "add_to_cart": "In den Warenkorb",
-        "sold_out": "Ausverkauft",
-        "sale": "Sonderpreis",
-        "variant": "Variante",
-        "choose_variant": "Variante anzeigen",
-        "quantity": "Menge",
-        "description": "Beschreibung",
-        "shipping_returns": "Versand und Rückgabe",
-        "gallery": "Produktbilder",
-        "media_n": "Bild {{ n }} von {{ count }}",
-        "media_prev": "Vorheriges Bild",
-        "media_next": "Nächstes Bild",
-        "unavailable": "Derzeit nicht lieferbar",
-        "gpsr_title": "Produktsicherheit",
-        "gpsr_manufacturer": "Hersteller",
-        "gpsr_responsible": "Verantwortliche Person in der EU",
-        "gpsr_contact": "Kontakt",
-        "gpsr_safety": "Sicherheitshinweise",
-        "in_stock": "Lieferbar",
-        "option_unavailable": "nicht lieferbar",
-        "price_each": "Preis",
-        "shipping": "Versand",
-        "shipping_at_checkout": "an der Kasse berechnet",
-        "total": "Gesamt",
-        "delivery_label": "Liefertermin",
-        "delivery_prefix": "voraussichtlich"
+    "empty": "Hier gibt es noch keine Produkte.",
+    "view_all": "Alle ansehen",
+    "all_title": "Kategorien",
+    "remove_filter": "Filter {{ name }} entfernen",
+    "reset_all": "Alle zurücksetzen"
+  },
+  "cart": {
+    "title": "Warenkorb",
+    "product": "Produkt",
+    "quantity": "Menge",
+    "quantity_for": "Menge für {{ title }}",
+    "total": "Summe",
+    "remove": "Entfernen",
+    "note": "Anmerkung zur Bestellung",
+    "subtotal": "Zwischensumme",
+    "taxes_included": "inkl. MwSt.",
+    "taxes_excluded": "zzgl. MwSt.",
+    "shipping_at_checkout": "Versandkosten werden an der Kasse berechnet.",
+    "update": "Warenkorb aktualisieren",
+    "checkout": "Zur Kasse",
+    "empty": "Ihr Warenkorb ist leer.",
+    "continue": "Weiter einkaufen"
+  },
+  "search": {
+    "title": "Suche",
+    "results_count": {
+      "one": "{{ count }} Ergebnis für „{{ terms }}“",
+      "other": "{{ count }} Ergebnisse für „{{ terms }}“"
     },
-    "collection": {
-        "filter": "Filter und Sortierung",
-        "apply": "Anwenden",
-        "reset": "Zurücksetzen",
-        "sort_by": "Sortieren nach",
-        "price_from": "Preis von",
-        "price_to": "bis",
-        "products_count": {
-            "one": "{{ count }} Produkt",
-            "other": "{{ count }} Produkte"
-        },
-        "empty": "Hier gibt es noch keine Produkte.",
-        "view_all": "Alle ansehen",
-        "all_title": "Kategorien"
-    },
-    "cart": {
-        "title": "Warenkorb",
-        "product": "Produkt",
-        "quantity": "Menge",
-        "quantity_for": "Menge für {{ title }}",
-        "total": "Summe",
-        "remove": "Entfernen",
-        "note": "Anmerkung zur Bestellung",
-        "subtotal": "Zwischensumme",
-        "taxes_included": "inkl. MwSt.",
-        "taxes_excluded": "zzgl. MwSt.",
-        "shipping_at_checkout": "Versandkosten werden an der Kasse berechnet.",
-        "update": "Warenkorb aktualisieren",
-        "checkout": "Zur Kasse",
-        "empty": "Ihr Warenkorb ist leer.",
-        "continue": "Weiter einkaufen"
-    },
-    "search": {
-        "title": "Suche",
-        "results_count": {
-            "one": "{{ count }} Ergebnis für „{{ terms }}“",
-            "other": "{{ count }} Ergebnisse für „{{ terms }}“"
-        },
-        "no_results": "Keine Treffer. Bitte versuchen Sie einen anderen Begriff."
-    },
-    "footer": {
-        "trust_label": "Unsere Versprechen",
-        "legal_label": "Rechtliches",
-        "payment_label": "Zahlungsarten",
-        "consent": "Cookie-Einstellungen",
-        "legal_hint": "Nur im Theme-Editor sichtbar: Es fehlen Rechtstexte (z. B. Datenschutz, Widerruf, Versand). Bitte unter Einstellungen > Richtlinien hinterlegen, ebenso Impressum und AGB. Technischer Hinweis, keine Rechtsberatung.",
-        "withdrawal": "Vertrag widerrufen",
-        "accessibility": "Barrierefreiheit",
-        "shipping_label": "Versand",
-        "mode_name": "Farbmodus"
-    },
-    "contact": {
-        "name": "Name",
-        "email": "E-Mail",
-        "phone": "Telefon",
-        "message": "Nachricht",
-        "send": "Senden",
-        "success": "Danke! Ihre Nachricht wurde gesendet.",
-        "privacy_hint": "Ihre Angaben verwenden wir nur zur Bearbeitung Ihrer Anfrage. Mehr dazu in der"
-    },
-    "not_found": {
-        "title": "Seite nicht gefunden",
-        "text": "Die Seite gibt es nicht (mehr). Vielleicht hilft die Suche.",
-        "back": "Zur Startseite"
-    },
-    "blog": {
-        "empty": "Noch keine Beiträge.",
-        "back": "Zurück zum Blog"
-    },
-    "password": {
-        "label": "Passwort",
-        "submit": "Shop betreten"
-    },
-    "gift_card": {
-        "title": "Geschenkgutschein",
-        "code_label": "Gutscheincode",
-        "disabled": "Dieser Gutschein ist nicht mehr gültig.",
-        "expires_on": "Gültig bis {{ date }}",
-        "shop_link": "Zum Shop"
-    },
-    "date_formats": {
-        "date": "%d.%m.%Y"
-    },
-    "newsletter": {
-        "email": "E-Mail-Adresse",
-        "submit": "Anmelden",
-        "success": "Danke! Bitte bestätigen Sie die Anmeldung über den Link in der E-Mail, falls wir Ihnen eine schicken.",
-        "note": "Abmeldung jederzeit über den Link in jeder E-Mail."
-    },
-    "video": {
-        "consent": "Beim Abspielen werden Daten an {{ provider }} übertragen. Das Video wird erst nach Ihrem Klick geladen.",
-        "load": "Video von {{ provider }} laden",
-        "needs_js": "Zum Abspielen wird JavaScript benötigt.",
-        "missing": "Nur im Theme-Editor sichtbar: Bitte eine YouTube- oder Vimeo-Adresse eintragen."
-    },
-    "notifications": {
-        "label": "Benachrichtigungen",
-        "label_unread": "Benachrichtigungen, %s ungelesen",
-        "title": "Benachrichtigungen",
-        "empty": "Keine neuen Benachrichtigungen.",
-        "editor_hint": "Nur im Theme-Editor sichtbar: Die MichaThemeV5-App antwortet nicht unter dem eingestellten Pfad. Besucher sehen die Glocke dann nicht.",
-        "read_all": "Alle gelesen",
-        "hide_read": "Gelesene ausblenden",
-        "hide": "Ausblenden",
-        "hide_label": "Meldung ausblenden: %s",
-        "show_all": "Alle anzeigen",
-        "show_all_count": "Alle anzeigen (%s)",
-        "all_title": "Alle Benachrichtigungen",
-        "close": "Fenster schließen",
-        "state_new": "Neu",
-        "state_read": "Gelesen",
-        "open_link": "Ansehen",
-        "done_read": "Alle Meldungen sind gelesen.",
-        "done_hidden": "%s gelesene Meldungen ausgeblendet.",
-        "error": "Das hat nicht geklappt. Bitte erneut versuchen."
-    },
-    "sections_text": {
-        "usp_label": "Unsere Vorteile"
-    }
+    "no_results": "Keine Treffer. Bitte versuchen Sie einen anderen Begriff."
+  },
+  "footer": {
+    "trust_label": "Unsere Versprechen",
+    "legal_label": "Rechtliches",
+    "payment_label": "Zahlungsarten",
+    "consent": "Cookie-Einstellungen",
+    "legal_hint": "Nur im Theme-Editor sichtbar: Es fehlen Rechtstexte (z. B. Datenschutz, Widerruf, Versand). Bitte unter Einstellungen > Richtlinien hinterlegen, ebenso Impressum und AGB. Technischer Hinweis, keine Rechtsberatung.",
+    "withdrawal": "Vertrag widerrufen",
+    "accessibility": "Barrierefreiheit",
+    "shipping_label": "Versand",
+    "mode_name": "Farbmodus"
+  },
+  "contact": {
+    "name": "Name",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "message": "Nachricht",
+    "send": "Senden",
+    "success": "Danke! Ihre Nachricht wurde gesendet.",
+    "privacy_hint": "Ihre Angaben verwenden wir nur zur Bearbeitung Ihrer Anfrage. Mehr dazu in der"
+  },
+  "not_found": {
+    "title": "Seite nicht gefunden",
+    "text": "Die Seite gibt es nicht (mehr). Vielleicht hilft die Suche.",
+    "back": "Zur Startseite"
+  },
+  "blog": {
+    "empty": "Noch keine Beiträge.",
+    "back": "Zurück zum Blog"
+  },
+  "password": {
+    "label": "Passwort",
+    "submit": "Shop betreten"
+  },
+  "gift_card": {
+    "title": "Geschenkgutschein",
+    "code_label": "Gutscheincode",
+    "disabled": "Dieser Gutschein ist nicht mehr gültig.",
+    "expires_on": "Gültig bis {{ date }}",
+    "shop_link": "Zum Shop"
+  },
+  "date_formats": {
+    "date": "%d.%m.%Y"
+  },
+  "newsletter": {
+    "email": "E-Mail-Adresse",
+    "submit": "Anmelden",
+    "success": "Danke! Bitte bestätigen Sie die Anmeldung über den Link in der E-Mail, falls wir Ihnen eine schicken.",
+    "note": "Abmeldung jederzeit über den Link in jeder E-Mail."
+  },
+  "video": {
+    "consent": "Beim Abspielen werden Daten an {{ provider }} übertragen. Das Video wird erst nach Ihrem Klick geladen.",
+    "load": "Video von {{ provider }} laden",
+    "needs_js": "Zum Abspielen wird JavaScript benötigt.",
+    "missing": "Nur im Theme-Editor sichtbar: Bitte eine YouTube- oder Vimeo-Adresse eintragen."
+  },
+  "notifications": {
+    "label": "Benachrichtigungen",
+    "label_unread": "Benachrichtigungen, %s ungelesen",
+    "title": "Benachrichtigungen",
+    "empty": "Keine neuen Benachrichtigungen.",
+    "editor_hint": "Nur im Theme-Editor sichtbar: Die MichaThemeV5-App antwortet nicht unter dem eingestellten Pfad. Besucher sehen die Glocke dann nicht.",
+    "read_all": "Alle gelesen",
+    "hide_read": "Gelesene ausblenden",
+    "hide": "Ausblenden",
+    "hide_label": "Meldung ausblenden: %s",
+    "show_all": "Alle anzeigen",
+    "show_all_count": "Alle anzeigen (%s)",
+    "all_title": "Alle Benachrichtigungen",
+    "close": "Fenster schließen",
+    "state_new": "Neu",
+    "state_read": "Gelesen",
+    "open_link": "Ansehen",
+    "done_read": "Alle Meldungen sind gelesen.",
+    "done_hidden": "%s gelesene Meldungen ausgeblendet.",
+    "error": "Das hat nicht geklappt. Bitte erneut versuchen."
+  },
+  "sections_text": {
+    "usp_label": "Unsere Vorteile"
+  }
 }

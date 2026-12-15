@@ -149,6 +149,16 @@
 
   // Kaufkasten: Gesamt = Preis x Menge, Liefertermin aus Werktagen (ohne Sa/So), Handy-Leiste weg wenn echter Knopf sichtbar
   // Galerie: Pfeile, aktives Vorschaubild, Start beim Bild der Variante. Ohne JS bleibt Wischen + Sprunglinks
+  // Filter-Box am Desktop immer offen, am Handy eingeklappt
+  function setupFiltersBox() {
+    var boxes = document.querySelectorAll('[data-mt-filters-box]');
+    if (!boxes.length) return;
+    var mq = window.matchMedia('(min-width: 64rem)');
+    var sync = function () { boxes.forEach(function (b) { if (mq.matches) b.open = true; }); };
+    sync();
+    if (mq.addEventListener) mq.addEventListener('change', sync);
+  }
+
   function setupGallery() {
     document.querySelectorAll('[data-mt-gallery-box]').forEach(function (wrap) {
       var list = wrap.querySelector('.mt-gallery');
@@ -246,5 +256,6 @@
   setupConsent();
   setupRecommendations();
   setupBuybox();
+  setupFiltersBox();
   setupGallery();
 })();
