@@ -1,5 +1,11 @@
 # Änderungen
 
+## [2.5.7] - 2026-12-15
+
+- Kategorieseite: großer Titel mit Anzahl daneben, aktive Filter als kleine Chips zum Entfernen und „Alle zurücksetzen“.
+- Am Handy klappt der Filter hinter einem Knopf zusammen, am Desktop bleibt er offen.
+- Seitenzahlen rund, die aktuelle Seite in Textfarbe statt Rot. Leerer Zustand als ruhiger Kasten. Gilt auch für die Suche.
+
 ## [2.5.6] - 2026-12-15
 
 - Produktgalerie: runde Pfeile im Bild zum Blättern, das aktive Vorschaubild hat einen klaren Rahmen. Ein Klick auf ein Vorschaubild blättert ruhig, die Seite springt nicht mehr.
