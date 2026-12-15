@@ -329,8 +329,16 @@
       w.appendChild(t);
     });
     var hs = Array.prototype.filter.call(prose.querySelectorAll('h2'), function (h) { return h.textContent.trim() !== ''; });
+    if (hs.length < MIN) { return; }
     var box = prose.closest('.mt-read');
-    if (hs.length < MIN || !box) { return; }
+    if (!box) {
+      // Shopware/JTL: langer Text aus dem Seiten-Editor > selbst einrahmen, kurze Texte bleiben wie sie sind
+      box = document.createElement('div');
+      box.className = 'mt-read mt-read--auto';
+      prose.parentNode.insertBefore(box, prose);
+      box.appendChild(prose);
+      prose.classList.add('mt-prose');
+    }
     var nav = document.createElement('nav');
     nav.className = 'mt-toc';
     nav.setAttribute('aria-label', prose.getAttribute('data-mt-toc-label') || (document.documentElement.lang.indexOf('de') === 0 ? 'Auf dieser Seite' : 'On this page'));

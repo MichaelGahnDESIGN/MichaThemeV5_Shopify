@@ -674,3 +674,5 @@ a.mt-option__value:hover { border-color: var(--mt-text); color: var(--mt-text); 
 .mt-404__popular .mt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (min-width: 48rem) { .mt-404__popular .mt-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .mt-read__back { margin-top: 2rem; }
+.mt-read--auto { margin-inline: 0; }
+.mt-read--auto > .mt-prose { max-width: 70ch; margin-top: 0; }
