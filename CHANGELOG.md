@@ -1,5 +1,9 @@
 # Änderungen
 
+## [2.5.13] - 2026-12-16
+
+- Dunkelmodus-Feinschliff: Bildfläche und Teilen-Knöpfe nutzen nur noch Farben aus den Theme-Variablen (keine festen Farbwerte im CSS). Aussehen praktisch gleich.
+
 ## [2.5.12] - 2026-12-16
 
 - Dunkelmodus-Feinschliff: Produktbilder liegen im Dunkeln auf einer hellgrauen Fläche mit runden Ecken und sind leicht gedimmt.

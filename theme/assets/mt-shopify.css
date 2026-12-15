@@ -677,23 +677,23 @@ a.mt-option__value:hover { border-color: var(--mt-text); color: var(--mt-text); 
 .mt-read--auto { margin-inline: 0; }
 .mt-read--auto > .mt-prose { max-width: 70ch; margin-top: 0; }
 
-/* Dunkel-Feinschliff 2.5.12 */
+/* Dunkel-Feinschliff 2.5.12/2.5.13 */
 /* kein weißes Aufblitzen: html bekommt gleich die Seitenfarbe */
 html { background-color: var(--mt-bg); }
 /* Fokus im Dunkeln rot (Akzent-Text), Scrollbalken dunkel */
 :root[data-theme="dark"] { --mt-focus: var(--mt-accent-text); scrollbar-color: var(--mt-border-strong) var(--mt-bg); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --mt-focus: var(--mt-accent-text); scrollbar-color: var(--mt-border-strong) var(--mt-bg); } }
-/* Bildfläche: weiße Packshots auf hellgrauem Grund, leicht gedimmt (Token aus dem Kit, sonst Rückfallwert).
+/* Bildfläche: weiße Packshots auf hellgrauem Grund, leicht gedimmt (Token aus dem Kit, sonst aus Textfarbe gemischt).
    Teilen-Plugin: Akzent aufhellen, Farbton aus den Plugin-Einstellungen bleibt. Auswahllisten dunkel, Karten-Hover als Linie statt Schatten */
-:root[data-theme="dark"] .mt-card__media, :root[data-theme="dark"] .mt-gallery__item { background-color: var(--mt-img-surface, #e6e6ea); border-radius: 9px; }
-:root[data-theme="dark"] .mt-card__media img, :root[data-theme="dark"] .mt-gallery__img, :root[data-theme="dark"] .mt-thumbs__img, :root[data-theme="dark"] .mt-cart__img { background-color: var(--mt-img-surface, #e6e6ea); border-radius: 9px; filter: brightness(.93); }
-:root[data-theme="dark"] .mgd-share { --c: color-mix(in srgb, var(--mgd-share-accent, #c8161a) 55%, #fff); --on: var(--mt-bg); }
+:root[data-theme="dark"] .mt-card__media, :root[data-theme="dark"] .mt-gallery__item { background-color: var(--mt-img-surface, color-mix(in srgb, var(--mt-text) 95%, var(--mt-bg))); border-radius: 9px; }
+:root[data-theme="dark"] .mt-card__media img, :root[data-theme="dark"] .mt-gallery__img, :root[data-theme="dark"] .mt-thumbs__img, :root[data-theme="dark"] .mt-cart__img { background-color: var(--mt-img-surface, color-mix(in srgb, var(--mt-text) 95%, var(--mt-bg))); border-radius: 9px; filter: brightness(.93); }
+:root[data-theme="dark"] .mgd-share { --c: color-mix(in srgb, var(--mgd-share-accent, var(--mt-accent)) 55%, var(--mt-text)); --on: var(--mt-bg); }
 :root[data-theme="dark"] select option, :root[data-theme="dark"] select optgroup { background-color: var(--mt-surface); color: var(--mt-text); }
 :root[data-theme="dark"] .mt-card:hover { box-shadow: 0 0 0 1px var(--mt-border-strong); }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .mt-card__media, :root:not([data-theme="light"]) .mt-gallery__item { background-color: var(--mt-img-surface, #e6e6ea); border-radius: 9px; }
-  :root:not([data-theme="light"]) .mt-card__media img, :root:not([data-theme="light"]) .mt-gallery__img, :root:not([data-theme="light"]) .mt-thumbs__img, :root:not([data-theme="light"]) .mt-cart__img { background-color: var(--mt-img-surface, #e6e6ea); border-radius: 9px; filter: brightness(.93); }
-  :root:not([data-theme="light"]) .mgd-share { --c: color-mix(in srgb, var(--mgd-share-accent, #c8161a) 55%, #fff); --on: var(--mt-bg); }
+  :root:not([data-theme="light"]) .mt-card__media, :root:not([data-theme="light"]) .mt-gallery__item { background-color: var(--mt-img-surface, color-mix(in srgb, var(--mt-text) 95%, var(--mt-bg))); border-radius: 9px; }
+  :root:not([data-theme="light"]) .mt-card__media img, :root:not([data-theme="light"]) .mt-gallery__img, :root:not([data-theme="light"]) .mt-thumbs__img, :root:not([data-theme="light"]) .mt-cart__img { background-color: var(--mt-img-surface, color-mix(in srgb, var(--mt-text) 95%, var(--mt-bg))); border-radius: 9px; filter: brightness(.93); }
+  :root:not([data-theme="light"]) .mgd-share { --c: color-mix(in srgb, var(--mgd-share-accent, var(--mt-accent)) 55%, var(--mt-text)); --on: var(--mt-bg); }
   :root:not([data-theme="light"]) select option, :root:not([data-theme="light"]) select optgroup { background-color: var(--mt-surface); color: var(--mt-text); }
   :root:not([data-theme="light"]) .mt-card:hover { box-shadow: 0 0 0 1px var(--mt-border-strong); }
 }
