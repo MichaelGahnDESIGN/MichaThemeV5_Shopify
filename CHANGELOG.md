@@ -1,5 +1,11 @@
 # Änderungen
 
+## [2.5.12] - 2026-12-16
+
+- Dunkelmodus-Feinschliff: Produktbilder liegen im Dunkeln auf einer hellgrauen Fläche mit runden Ecken und sind leicht gedimmt.
+- Deutlicher roter Fokus-Rahmen für die Tastatur, kein weißes Aufblitzen beim Laden, dunkle Auswahllisten und Scrollbalken.
+- Karten-Hover als feine Linie statt Schatten, Teilen-Knöpfe im Dunkeln gut lesbar. Im hellen Modus ändert sich nichts.
+
 ## [2.5.11] - 2026-12-15
 
 - Inhaltsseiten und Blog: ruhiges Lese-Layout mit großem Titel und angenehmer Zeilenlänge. Ab vier Zwischenüberschriften erscheint rechts die Liste „Auf dieser Seite“, die beim Lesen mitläuft (am Handy ausgeblendet). Tabellen lassen sich am Handy seitlich wischen.
