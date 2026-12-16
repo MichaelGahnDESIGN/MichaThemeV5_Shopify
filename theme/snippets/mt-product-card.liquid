@@ -16,9 +16,10 @@
         <span class="mt-card__placeholder"></span>
       {%- endif -%}
     </a>
-    {%- if product.available == false -%}
+    {%- comment -%}Ausverkauft nur bei Kennzeichnung „markieren“, beide Siegel hängen am Schalter listing_badges (CSS data-mt-badges){%- endcomment -%}
+    {%- if product.available == false and settings.mt_soldout_display == 'mark' -%}
       <span class="mt-badge mt-badge--soldout">{{ 'products.sold_out' | t }}</span>
-    {%- elsif product.compare_at_price > product.price -%}
+    {%- elsif product.available and product.compare_at_price > product.price -%}
       <span class="mt-badge mt-badge--sale">{{ 'products.sale' | t }}</span>
     {%- endif -%}
     {%- render 'mt-fav-button', product: product, place: 'card' -%}

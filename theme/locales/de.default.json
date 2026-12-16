@@ -68,7 +68,8 @@
     "shipping_at_checkout": "an der Kasse berechnet",
     "total": "Gesamt",
     "delivery_label": "Liefertermin",
-    "delivery_prefix": "voraussichtlich"
+    "delivery_prefix": "voraussichtlich",
+    "show_variant": "Anzeigen"
   },
   "collection": {
     "filter": "Filter und Sortierung",

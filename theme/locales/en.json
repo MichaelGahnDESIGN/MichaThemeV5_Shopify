@@ -68,7 +68,8 @@
     "shipping_at_checkout": "calculated at checkout",
     "total": "Total",
     "delivery_label": "Delivery",
-    "delivery_prefix": "estimated"
+    "delivery_prefix": "estimated",
+    "show_variant": "Show"
   },
   "collection": {
     "filter": "Filter and sort",

@@ -422,6 +422,10 @@
                 "mt_dark_accent": {
                     "label": "Dunkel: Akzent",
                     "info": "Ersetzt im dunklen Modus die Akzentfarbe."
+                },
+                "mt_dark_image_surface": {
+                    "label": "Ruhige Bildfläche für Produktbilder im Dunkeln",
+                    "info": "Weiße Produktfotos stehen im Dunkelmodus auf einer hellgrauen, leicht gedimmten Fläche statt grell weiß."
                 }
             }
         },
@@ -875,6 +879,10 @@
                 "mt_detail_trust": {
                     "label": "Vertrauens-Hinweise unter dem Kaufbutton",
                     "info": "Zeigt die Vertrauens-Hinweise 1 bis 3 aus „Footer“."
+                },
+                "mt_variant_buttons": {
+                    "label": "Varianten als Knöpfe statt Auswahlliste",
+                    "info": "Aus = eine Auswahlliste mit Knopf „Anzeigen“."
                 }
             }
         },
@@ -1055,6 +1063,24 @@
                 }
             }
         },
-        "expert": "Experte"
+        "expert": "Experte",
+        "mt_cart": {
+            "name": "Warenkorb und Kasse",
+            "help": "Warenkorb und Bestellschritte",
+            "settings": {
+                "mt_cart_bar": {
+                    "label": "Fester Kassen-Streifen im Warenkorb am Handy"
+                }
+            }
+        },
+        "mt_content": {
+            "name": "Inhaltsseiten",
+            "help": "Lange Texte wie Über uns oder FAQ",
+            "settings": {
+                "mt_content_toc": {
+                    "label": "Liste „Auf dieser Seite“ bei langen Texten"
+                }
+            }
+        }
     }
 }

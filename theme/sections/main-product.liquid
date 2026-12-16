@@ -67,7 +67,21 @@
       <p class="mt-product__shipping-time mt-product__shipping-time--none" role="status">{{ 'products.unavailable' | t }}</p>
     {%- endif -%}
 
-    {%- unless product.has_only_default_variant -%}
+    {%- if product.has_only_default_variant == false and settings.mt_variant_buttons == false -%}
+      {%- comment -%}Schalter „Varianten als Knöpfe“ aus: klassische Auswahlliste, „Anzeigen“ lädt die Variante (ohne JS, kein Auto-Reload){%- endcomment -%}
+      <form class="mt-variant-pick" action="{{ product.url }}" method="get">
+        <label for="mt-variant-{{ section.id }}">{{ product.options | join: ' / ' | escape }}</label>
+        <div class="mt-variant-pick__row">
+          <select id="mt-variant-{{ section.id }}" name="variant">
+            {%- for v in product.variants -%}
+              <option value="{{ v.id }}"{% if v.id == current_variant.id %} selected{% endif %}>{{ v.title | escape }}{% unless v.available %} – {{ 'products.option_unavailable' | t }}{% endunless %}</option>
+            {%- endfor -%}
+          </select>
+          <button type="submit" class="mt-btn mt-btn--ghost">{{ 'products.show_variant' | t }}</button>
+        </div>
+      </form>
+    {%- endif -%}
+    {%- unless product.has_only_default_variant or settings.mt_variant_buttons == false -%}
       {%- comment -%}Varianten als Knöpfe - jeder Wert ist ein Link auf die passende Variante (Server liefert Preis, Grundpreis, Lager), geht ohne JS, kein Auto-Reload (WCAG 3.2.2){%- endcomment -%}
       <div class="mt-options">
         {%- for option in product.options_with_values -%}

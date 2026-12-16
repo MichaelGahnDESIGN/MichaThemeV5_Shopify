@@ -422,6 +422,10 @@
                 "mt_dark_accent": {
                     "label": "Dark: accent",
                     "info": "Replaces the accent color in dark mode."
+                },
+                "mt_dark_image_surface": {
+                    "label": "Calm image surface for product photos in dark mode",
+                    "info": "White product photos sit on a light grey, slightly dimmed surface instead of bright white."
                 }
             }
         },
@@ -875,6 +879,10 @@
                 "mt_detail_trust": {
                     "label": "Trust notes below the buy button",
                     "info": "Shows trust notes 1 to 3 from “Footer”."
+                },
+                "mt_variant_buttons": {
+                    "label": "Variants as buttons instead of a dropdown",
+                    "info": "Off = a dropdown with a “Show” button."
                 }
             }
         },
@@ -1055,6 +1063,24 @@
                 }
             }
         },
-        "expert": "Expert"
+        "expert": "Expert",
+        "mt_cart": {
+            "name": "Cart and checkout",
+            "help": "Cart and checkout steps",
+            "settings": {
+                "mt_cart_bar": {
+                    "label": "Fixed checkout bar in the cart on mobile"
+                }
+            }
+        },
+        "mt_content": {
+            "name": "Content pages",
+            "help": "Long texts such as About us or FAQ",
+            "settings": {
+                "mt_content_toc": {
+                    "label": "“On this page” list for long texts"
+                }
+            }
+        }
     }
 }

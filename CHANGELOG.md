@@ -1,5 +1,10 @@
 # Änderungen
 
+## [2.5.14] - 2026-12-16
+
+- Einstellungen: neue Schalter im Theme-Editor, ab Werk an: Varianten als Knöpfe (aus = Auswahlliste mit Knopf „Anzeigen“), fester Kassen-Streifen im Warenkorb am Handy, Liste „Auf dieser Seite“, ruhige Bildfläche im Dunkeln. Neue Gruppen „Warenkorb und Kasse“ und „Inhaltsseiten“.
+- „Ausverkauft“ erscheint nur noch, wenn die Kennzeichnung auf „markieren“ steht, und hängt wie Sonderpreis am Siegel-Schalter.
+
 ## [2.5.13] - 2026-12-16
 
 - Dunkelmodus-Feinschliff: Bildfläche und Teilen-Knöpfe nutzen nur noch Farben aus den Theme-Variablen (keine festen Farbwerte im CSS). Aussehen praktisch gleich.

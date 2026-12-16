@@ -63,6 +63,7 @@
       </div>
     {%- endform -%}
     {%- comment -%} Handy: Kassen-Streifen fest unten, weg wenn der echte Knopf im Bild ist {%- endcomment -%}
+    {%- if settings.mt_cart_bar -%}
     <div class="mt-cart-bar" data-mt-cart-bar>
       <div class="mt-cart-bar__sum">
         <span class="mt-cart-bar__label">{{ 'cart.subtotal' | t }}</span>
@@ -70,6 +71,7 @@
       </div>
       <button type="submit" name="checkout" form="mt-cart-form" class="mt-btn mt-cart-bar__btn">{{ 'cart.checkout' | t }}</button>
     </div>
+    {%- endif -%}
   {%- else -%}
     <div class="mt-cart-empty" role="status">
       <p class="mt-cart-empty__title">{{ 'cart.empty' | t }}</p>

@@ -2,7 +2,7 @@
     {
         "name": "theme_info",
         "theme_name": "MichaThemeV5",
-        "theme_version": "2.5.13",
+        "theme_version": "2.5.14",
         "theme_author": "Michael Gahn DESIGN",
         "theme_documentation_url": "https://theme.michael-gahn.de",
         "theme_support_url": "https://theme.michael-gahn.de"
@@ -165,6 +165,13 @@
                 "id": "mt_dark_accent",
                 "label": "t:settings_schema.mt_colors.settings.mt_dark_accent.label",
                 "info": "t:settings_schema.mt_colors.settings.mt_dark_accent.info"
+            },
+            {
+                "type": "checkbox",
+                "id": "mt_dark_image_surface",
+                "default": true,
+                "label": "t:settings_schema.mt_colors.settings.mt_dark_image_surface.label",
+                "info": "t:settings_schema.mt_colors.settings.mt_dark_image_surface.info"
             }
         ]
     },
@@ -888,6 +895,13 @@
             },
             {
                 "type": "checkbox",
+                "id": "mt_variant_buttons",
+                "default": true,
+                "label": "t:settings_schema.mt_detail.settings.mt_variant_buttons.label",
+                "info": "t:settings_schema.mt_detail.settings.mt_variant_buttons.info"
+            },
+            {
+                "type": "checkbox",
                 "id": "mt_detail_trust",
                 "label": "t:settings_schema.mt_detail.settings.mt_detail_trust.label",
                 "info": "t:settings_schema.mt_detail.settings.mt_detail_trust.info",
@@ -1011,6 +1025,36 @@
                 "id": "mt_legal_withdrawal_page",
                 "label": "t:settings_schema.mt_legal.settings.mt_legal_withdrawal_page.label",
                 "info": "t:settings_schema.mt_legal.settings.mt_legal_withdrawal_page.info"
+            }
+        ]
+    },
+    {
+        "name": "t:settings_schema.mt_cart.name",
+        "settings": [
+            {
+                "type": "paragraph",
+                "content": "t:settings_schema.mt_cart.help"
+            },
+            {
+                "type": "checkbox",
+                "id": "mt_cart_bar",
+                "label": "t:settings_schema.mt_cart.settings.mt_cart_bar.label",
+                "default": true
+            }
+        ]
+    },
+    {
+        "name": "t:settings_schema.mt_content.name",
+        "settings": [
+            {
+                "type": "paragraph",
+                "content": "t:settings_schema.mt_content.help"
+            },
+            {
+                "type": "checkbox",
+                "id": "mt_content_toc",
+                "label": "t:settings_schema.mt_content.settings.mt_content_toc.label",
+                "default": true
             }
         ]
     },
