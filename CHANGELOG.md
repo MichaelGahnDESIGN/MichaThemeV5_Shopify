@@ -1,5 +1,10 @@
 # Änderungen
 
+## [2.5.15] - 2026-12-16
+
+- Abgleich mit den Prüfungen der Pro-Basis, Aussehen gleich: Abdunkeln hinter „Alle Meldungen“ nutzt Theme-Farben, Augen-Knopf im Passwortfeld und Vorschaubilder ohne Verschieben, Häkchen-Symbol im Footer ohne http-Adresse.
+- Liefertermin im Kaufkasten nutzt ein eigenes Merkmal (data-mt-eta), damit er sich nicht mit der Pro-Lieferanzeige überschneidet.
+
 ## [2.5.14] - 2026-12-16
 
 - Einstellungen: neue Schalter im Theme-Editor, ab Werk an: Varianten als Knöpfe (aus = Auswahlliste mit Knopf „Anzeigen“), fester Kassen-Streifen im Warenkorb am Handy, Liste „Auf dieser Seite“, ruhige Bildfläche im Dunkeln. Neue Gruppen „Warenkorb und Kasse“ und „Inhaltsseiten“.

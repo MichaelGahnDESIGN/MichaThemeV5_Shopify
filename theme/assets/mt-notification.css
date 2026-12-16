@@ -58,7 +58,9 @@
 .mt-notification__show-all { display: block; width: 100%; min-height: 2.75rem; margin-top: .5rem; border: 0; border-radius: var(--mt-r); background: var(--mt-accent); color: var(--mt-on-accent); font: inherit; font-weight: 700; cursor: pointer; }
 .mt-notification__dialog { box-sizing: border-box; width: min(42.5rem, calc(100% - 2rem)); max-height: calc(100dvh - 2rem); padding: 0; border: 1px solid var(--mt-border); border-radius: var(--mt-r); background: var(--mt-surface); color: var(--mt-text); overflow: hidden; }
 .mt-notification__dialog[open] { display: flex; flex-direction: column; }
-.mt-notification__dialog::backdrop { background: rgb(15 23 42 / .5); backdrop-filter: blur(6px); }
+.mt-notification__dialog::backdrop { background: color-mix(in srgb, var(--mt-text) 50%, transparent); backdrop-filter: blur(6px); }
+/* Abdunkeln im Dunkelmodus über den Hintergrund, nicht über die helle Schrift */
+:root[data-theme="dark"] .mt-notification__dialog::backdrop { background: color-mix(in srgb, var(--mt-bg) 70%, transparent); }
 .mt-notification__dialog-head { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; padding: 1.1rem 1.25rem; border-bottom: 1px solid var(--mt-border); }
 .mt-notification__dialog-head h2 { flex: 1; margin: 0; font-size: 1.3rem; }
 .mt-notification__dialog-close { width: 2.6rem; height: 2.6rem; border: 1px solid var(--mt-border-strong); border-radius: var(--mt-r); background: var(--mt-surface); color: var(--mt-text); font-size: 1.5rem; line-height: 1; cursor: pointer; }

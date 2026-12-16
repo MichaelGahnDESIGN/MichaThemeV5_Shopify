@@ -119,7 +119,7 @@
         <div><dt>{{ 'products.shipping' | t }}</dt><dd>{% if shop.shipping_policy.url != blank %}<a href="{{ shop.shipping_policy.url }}">{{ 'products.shipping_at_checkout' | t }}</a>{% else %}{{ 'products.shipping_at_checkout' | t }}{% endif %}</dd></div>
         <div class="mt-buybox__total"><dt>{{ 'products.total' | t }}</dt><dd data-mt-total aria-live="polite">{{ current_variant.price | money }}</dd></div>
         {%- if current_variant.available and mt_days != blank -%}
-          <div class="mt-buybox__date" data-mt-delivery="{{ mt_days | escape }}" data-lang="{{ request.locale.iso_code }}" data-prefix="{{ 'products.delivery_prefix' | t | escape }}" hidden><dt>{{ 'products.delivery_label' | t }}</dt><dd data-mt-delivery-out></dd></div>
+          <div class="mt-buybox__date" data-mt-eta="{{ mt_days | escape }}" data-lang="{{ request.locale.iso_code }}" data-prefix="{{ 'products.delivery_prefix' | t | escape }}" hidden><dt>{{ 'products.delivery_label' | t }}</dt><dd data-mt-eta-out></dd></div>
         {%- endif -%}
       </dl>
       {%- if current_variant.available -%}

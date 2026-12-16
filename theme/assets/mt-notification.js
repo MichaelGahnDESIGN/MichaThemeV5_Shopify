@@ -117,7 +117,7 @@
     }
     function panelItem(item) {
       var li = el('li', 'mt-notification__item' + (isRead(item) ? ' is-read' : ' is-unread'));
-      var title = el('button', 'mt-notification__item-title', String(item.title || '')); title.type = 'button'; title.setAttribute('aria-haspopup', 'dialog');
+      var title = el('button', 'mt-notification__item-title', String(item.title || '')); title.type = 'button';
       title.addEventListener('click', function () { markRead(item); openDialog(item); });
       li.appendChild(title);
       var text = typeof item.body === 'string' ? item.body.replace(/\s+/g, ' ').trim() : '';

@@ -224,9 +224,9 @@
         out.textContent = fmt(cents * n);
       });
     }
-    var del = box.querySelector('[data-mt-delivery]');
+    var del = box.querySelector('[data-mt-eta]');
     if (del) {
-      var m = (del.getAttribute('data-mt-delivery') || '').match(/^\s*(\d{1,2})\s*(?:[-–]\s*(\d{1,2}))?\s*$/);
+      var m = (del.getAttribute('data-mt-eta') || '').match(/^\s*(\d{1,2})\s*(?:[-–]\s*(\d{1,2}))?\s*$/);
       if (m) {
         var lo = parseInt(m[1], 10), hi = m[2] ? parseInt(m[2], 10) : lo;
         var add = function (n) {
@@ -237,7 +237,7 @@
         var lang = del.getAttribute('data-lang') || document.documentElement.lang || 'de';
         var f = new Intl.DateTimeFormat(lang, { weekday: 'short', day: 'numeric', month: 'numeric' });
         var a = f.format(add(lo)), b = f.format(add(Math.max(lo, hi)));
-        del.querySelector('[data-mt-delivery-out]').textContent = (del.getAttribute('data-prefix') || '') + ' ' + (a === b ? a : a + ' – ' + b);
+        del.querySelector('[data-mt-eta-out]').textContent = (del.getAttribute('data-prefix') || '') + ' ' + (a === b ? a : a + ' – ' + b);
         del.hidden = false;
       }
     }
