@@ -2,7 +2,7 @@
     {
         "name": "theme_info",
         "theme_name": "MichaThemeV5",
-        "theme_version": "2.5.15",
+        "theme_version": "2.5.16",
         "theme_author": "Michael Gahn DESIGN",
         "theme_documentation_url": "https://theme.michael-gahn.de",
         "theme_support_url": "https://theme.michael-gahn.de"
@@ -97,6 +97,13 @@
                 "default": "header"
             },
             {
+                "type": "checkbox",
+                "id": "mt_dark_image_surface",
+                "label": "t:settings_schema.mt_colors.settings.mt_dark_image_surface.label",
+                "info": "t:settings_schema.mt_colors.settings.mt_dark_image_surface.info",
+                "default": true
+            },
+            {
                 "type": "select",
                 "id": "mt_color_preset",
                 "label": "t:settings_schema.mt_colors.settings.mt_color_preset.label",
@@ -165,13 +172,6 @@
                 "id": "mt_dark_accent",
                 "label": "t:settings_schema.mt_colors.settings.mt_dark_accent.label",
                 "info": "t:settings_schema.mt_colors.settings.mt_dark_accent.info"
-            },
-            {
-                "type": "checkbox",
-                "id": "mt_dark_image_surface",
-                "default": true,
-                "label": "t:settings_schema.mt_colors.settings.mt_dark_image_surface.label",
-                "info": "t:settings_schema.mt_colors.settings.mt_dark_image_surface.info"
             }
         ]
     },
@@ -765,6 +765,19 @@
                 "default": "sidebar"
             },
             {
+                "type": "checkbox",
+                "id": "mt_card_stock",
+                "label": "t:settings_schema.mt_listing.settings.mt_card_stock.label",
+                "info": "t:settings_schema.mt_listing.settings.mt_card_stock.info",
+                "default": true
+            },
+            {
+                "type": "text",
+                "id": "mt_card_delivery",
+                "label": "t:settings_schema.mt_listing.settings.mt_card_delivery.label",
+                "info": "t:settings_schema.mt_listing.settings.mt_card_delivery.info"
+            },
+            {
                 "type": "select",
                 "id": "mt_card_style",
                 "label": "t:settings_schema.mt_listing.settings.mt_card_style.label",
@@ -800,19 +813,6 @@
                     }
                 ],
                 "default": "mark"
-            },
-            {
-                "type": "checkbox",
-                "id": "mt_card_stock",
-                "label": "t:settings_schema.mt_listing.settings.mt_card_stock.label",
-                "info": "t:settings_schema.mt_listing.settings.mt_card_stock.info",
-                "default": true
-            },
-            {
-                "type": "text",
-                "id": "mt_card_delivery",
-                "label": "t:settings_schema.mt_listing.settings.mt_card_delivery.label",
-                "info": "t:settings_schema.mt_listing.settings.mt_card_delivery.info"
             },
             {
                 "type": "header",
@@ -896,9 +896,9 @@
             {
                 "type": "checkbox",
                 "id": "mt_variant_buttons",
-                "default": true,
                 "label": "t:settings_schema.mt_detail.settings.mt_variant_buttons.label",
-                "info": "t:settings_schema.mt_detail.settings.mt_variant_buttons.info"
+                "info": "t:settings_schema.mt_detail.settings.mt_variant_buttons.info",
+                "default": true
             },
             {
                 "type": "checkbox",
@@ -972,15 +972,15 @@
             },
             {
                 "type": "text",
-                "id": "mt_legal_shipping_time",
-                "label": "t:settings_schema.mt_legal.settings.mt_legal_shipping_time.label",
-                "info": "t:settings_schema.mt_legal.settings.mt_legal_shipping_time.info"
-            },
-            {
-                "type": "text",
                 "id": "mt_delivery_days",
                 "label": "t:settings_schema.mt_legal.settings.mt_delivery_days.label",
                 "info": "t:settings_schema.mt_legal.settings.mt_delivery_days.info"
+            },
+            {
+                "type": "text",
+                "id": "mt_legal_shipping_time",
+                "label": "t:settings_schema.mt_legal.settings.mt_legal_shipping_time.label",
+                "info": "t:settings_schema.mt_legal.settings.mt_legal_shipping_time.info"
             },
             {
                 "type": "select",

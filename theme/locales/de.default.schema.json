@@ -386,6 +386,10 @@
                         "label": "Benutzerkonto-Einstellungen"
                     }
                 },
+                "mt_dark_image_surface": {
+                    "label": "Ruhige Bildfläche für Produktbilder im Dunkeln",
+                    "info": "Weiße Produktfotos stehen im Dunkelmodus auf einer hellgrauen, leicht gedimmten Fläche statt grell weiß."
+                },
                 "mt_color_preset": {
                     "label": "Farbvorlage",
                     "info": "„Basis“ nutzt die geprüften Theme-Farben. „Basis mit eigenen Farben“ übernimmt die Farben unter „Experte“, getrennt für Hell und Dunkel; leere Felder behalten die Basis-Farbe.",
@@ -422,10 +426,6 @@
                 "mt_dark_accent": {
                     "label": "Dunkel: Akzent",
                     "info": "Ersetzt im dunklen Modus die Akzentfarbe."
-                },
-                "mt_dark_image_surface": {
-                    "label": "Ruhige Bildfläche für Produktbilder im Dunkeln",
-                    "info": "Weiße Produktfotos stehen im Dunkelmodus auf einer hellgrauen, leicht gedimmten Fläche statt grell weiß."
                 }
             }
         },
@@ -804,6 +804,14 @@
                         "label": "Oben"
                     }
                 },
+                "mt_card_stock": {
+                    "label": "Lieferstatus auf der Produktkarte",
+                    "info": "Zeigt „Lieferbar“, wenn das Produkt verfügbar ist."
+                },
+                "mt_card_delivery": {
+                    "label": "Lieferzeit-Text auf der Produktkarte (optional)",
+                    "info": "Nur eintragen, was für alle Produkte stimmt, z. B. „Lieferzeit 1–3 Werktage“. Leer lassen = kein Text."
+                },
                 "mt_card_style": {
                     "label": "Kartenstil",
                     "options__1": {
@@ -825,14 +833,6 @@
                     "options__2": {
                         "label": "Ausblenden"
                     }
-                },
-                "mt_card_stock": {
-                    "label": "Lieferstatus auf Produktkarten",
-                    "info": "Zeigt „Lieferbar“, wenn das Produkt verfügbar ist."
-                },
-                "mt_card_delivery": {
-                    "label": "Lieferzeit-Text (optional)",
-                    "info": "Nur eintragen, was für alle Produkte stimmt, z. B. „Lieferzeit 1–3 Werktage“. Leer lassen = kein Text."
                 }
             }
         },
@@ -876,13 +876,13 @@
                         "label": "Aufklappbar"
                     }
                 },
-                "mt_detail_trust": {
-                    "label": "Vertrauens-Hinweise unter dem Kaufbutton",
-                    "info": "Zeigt die Vertrauens-Hinweise 1 bis 3 aus „Footer“."
-                },
                 "mt_variant_buttons": {
                     "label": "Varianten als Knöpfe statt Auswahlliste",
                     "info": "Aus = eine Auswahlliste mit Knopf „Anzeigen“."
+                },
+                "mt_detail_trust": {
+                    "label": "Vertrauens-Hinweise unter dem Kaufbutton",
+                    "info": "Zeigt die Vertrauens-Hinweise 1 bis 3 aus „Footer“."
                 }
             }
         },
@@ -898,13 +898,13 @@
                     "label": "Grundpreis anzeigen",
                     "info": "Pflicht, wo die Preisangabenverordnung einen Grundpreis verlangt."
                 },
-                "mt_legal_shipping_time": {
-                    "label": "Lieferzeit",
-                    "info": "Standard für alle Artikel, zum Beispiel „Lieferzeit: 2–4 Werktage“. Bitte nur eintragen, was Sie wirklich einhalten. Je Artikel überschreibbar mit dem Produkt-Metafeld mt.lieferzeit (einzeiliger Text). Leer = keine Angabe."
-                },
                 "mt_delivery_days": {
                     "label": "Lieferzeit in Werktagen (für den Liefertermin)",
                     "info": "Zum Beispiel 2-3. Daraus zeigt die Artikelseite einen voraussichtlichen Liefertermin als Datum (ohne Wochenende, Feiertage zählen nicht mit). Nur eintragen, was Sie wirklich einhalten. Je Artikel überschreibbar mit dem Metafeld mt.lieferzeit_tage. Leer = kein Datum."
+                },
+                "mt_legal_shipping_time": {
+                    "label": "Lieferzeit",
+                    "info": "Standard für alle Artikel, zum Beispiel „Lieferzeit: 2–4 Werktage“. Bitte nur eintragen, was Sie wirklich einhalten. Je Artikel überschreibbar mit dem Produkt-Metafeld mt.lieferzeit (einzeiliger Text). Leer = keine Angabe."
                 },
                 "mt_legal_lowest_price": {
                     "label": "Niedrigster Preis der letzten 30 Tage bei Streichpreisen",
@@ -931,6 +931,24 @@
                 "mt_legal_withdrawal_page": {
                     "label": "Seite „Vertrag widerrufen“",
                     "info": "Wird im Footer verlinkt. Die Seite sollte das Widerrufsformular bzw. die Widerrufsfunktion enthalten. Den Bestellbutton beschriftet die Shopify-Kasse, nicht das Theme."
+                }
+            }
+        },
+        "mt_cart": {
+            "name": "Warenkorb und Kasse",
+            "help": "Warenkorb und Bestellschritte",
+            "settings": {
+                "mt_cart_bar": {
+                    "label": "Fester Kassen-Streifen im Warenkorb am Handy"
+                }
+            }
+        },
+        "mt_content": {
+            "name": "Inhaltsseiten",
+            "help": "Lange Texte wie Über uns oder FAQ",
+            "settings": {
+                "mt_content_toc": {
+                    "label": "Liste „Auf dieser Seite“ bei langen Texten"
                 }
             }
         },
@@ -1009,10 +1027,6 @@
                         "label": "Schwebend unten links"
                     }
                 },
-                "mt_notification_proxy_path": {
-                    "label": "App-Proxy-Pfad",
-                    "info": "Muss mit dem Pfad in der MichaThemeV5-App übereinstimmen. Erlaubt sind nur Pfade, die mit /apps/, /a/, /community/ oder /tools/ beginnen."
-                },
                 "mt_notification_limit": {
                     "label": "Anzahl im Panel",
                     "info": "So viele aktuelle Meldungen zeigt die Glocke. Alle weiteren (bis 30) stehen unter „Alle anzeigen“."
@@ -1050,6 +1064,10 @@
                     "options__10": {
                         "label": "Neuigkeiten"
                     }
+                },
+                "mt_notification_proxy_path": {
+                    "label": "App-Proxy-Pfad",
+                    "info": "Muss mit dem Pfad in der MichaThemeV5-App übereinstimmen. Erlaubt sind nur Pfade, die mit /apps/, /a/, /community/ oder /tools/ beginnen."
                 }
             }
         },
@@ -1063,24 +1081,6 @@
                 }
             }
         },
-        "expert": "Experte",
-        "mt_cart": {
-            "name": "Warenkorb und Kasse",
-            "help": "Warenkorb und Bestellschritte",
-            "settings": {
-                "mt_cart_bar": {
-                    "label": "Fester Kassen-Streifen im Warenkorb am Handy"
-                }
-            }
-        },
-        "mt_content": {
-            "name": "Inhaltsseiten",
-            "help": "Lange Texte wie Über uns oder FAQ",
-            "settings": {
-                "mt_content_toc": {
-                    "label": "Liste „Auf dieser Seite“ bei langen Texten"
-                }
-            }
-        }
+        "expert": "Experte"
     }
 }

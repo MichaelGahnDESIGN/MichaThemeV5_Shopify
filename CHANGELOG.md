@@ -1,5 +1,9 @@
 # Änderungen
 
+## [2.5.16] - 2026-12-16
+
+- Theme wird jetzt 1:1 aus der gemeinsamen Pro-Basis gebaut: Beschriftungen im Theme-Editor wie bei den anderen Plattformen, Grund-CSS auf aktuellem Stand (Rückfall-Werte für eigene Link- und Ankündigungsfarben, Bildfläche als Variable). Aussehen gleich.
+
 ## [2.5.15] - 2026-12-16
 
 - Abgleich mit den Prüfungen der Pro-Basis, Aussehen gleich: Abdunkeln hinter „Alle Meldungen“ nutzt Theme-Farben, Augen-Knopf im Passwortfeld und Vorschaubilder ohne Verschieben, Häkchen-Symbol im Footer ohne http-Adresse.

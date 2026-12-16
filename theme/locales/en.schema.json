@@ -386,6 +386,10 @@
                         "label": "Customer account settings"
                     }
                 },
+                "mt_dark_image_surface": {
+                    "label": "Calm image surface for product images in dark mode",
+                    "info": "White product photos sit on a light grey, slightly dimmed surface instead of bright white."
+                },
                 "mt_color_preset": {
                     "label": "Color preset",
                     "info": "“Basic” uses the checked theme colors. “Basic with custom colors” applies the colors under “Expert”, separately for light and dark; empty fields keep the basic color.",
@@ -422,10 +426,6 @@
                 "mt_dark_accent": {
                     "label": "Dark: accent",
                     "info": "Replaces the accent color in dark mode."
-                },
-                "mt_dark_image_surface": {
-                    "label": "Calm image surface for product photos in dark mode",
-                    "info": "White product photos sit on a light grey, slightly dimmed surface instead of bright white."
                 }
             }
         },
@@ -804,6 +804,14 @@
                         "label": "Top"
                     }
                 },
+                "mt_card_stock": {
+                    "label": "Stock status on the product card",
+                    "info": "Shows “In stock” when the product is available."
+                },
+                "mt_card_delivery": {
+                    "label": "Delivery time text on the product card (optional)",
+                    "info": "Only enter what is true for all products, e.g. “Delivery in 1–3 business days”. Leave empty for no text."
+                },
                 "mt_card_style": {
                     "label": "Card style",
                     "options__1": {
@@ -825,14 +833,6 @@
                     "options__2": {
                         "label": "Hide"
                     }
-                },
-                "mt_card_stock": {
-                    "label": "Stock status on product cards",
-                    "info": "Shows “In stock” when the product is available."
-                },
-                "mt_card_delivery": {
-                    "label": "Delivery time text (optional)",
-                    "info": "Only enter what is true for all products, e.g. “Delivery in 1–3 business days”. Leave empty for no text."
                 }
             }
         },
@@ -876,13 +876,13 @@
                         "label": "Accordion"
                     }
                 },
-                "mt_detail_trust": {
-                    "label": "Trust notes below the buy button",
-                    "info": "Shows trust notes 1 to 3 from “Footer”."
-                },
                 "mt_variant_buttons": {
                     "label": "Variants as buttons instead of a dropdown",
                     "info": "Off = a dropdown with a “Show” button."
+                },
+                "mt_detail_trust": {
+                    "label": "Trust notes below the buy button",
+                    "info": "Shows trust notes 1 to 3 from “Footer”."
                 }
             }
         },
@@ -898,13 +898,13 @@
                     "label": "Show unit price",
                     "info": "Mandatory where price indication rules require a unit price."
                 },
+                "mt_delivery_days": {
+                    "label": "Delivery time in business days (for the delivery date)",
+                    "info": "For example 2-3. The product page then shows an estimated delivery date (weekends skipped, public holidays not counted). Only enter what you really keep. Can be overridden per product with the metafield mt.lieferzeit_tage. Empty = no date."
+                },
                 "mt_legal_shipping_time": {
                     "label": "Delivery time",
                     "info": "Default for all products, for example “Delivery time: 2–4 working days”. Only enter what you really keep. Can be overridden per product with the product metafield mt.lieferzeit (single line text). Empty = no information."
-                },
-                "mt_delivery_days": {
-                    "label": "Delivery time in working days (for the delivery date)",
-                    "info": "For example 2-3. The product page then shows an estimated delivery date (weekends skipped, public holidays not counted). Only enter what you really keep. Can be overridden per product with the metafield mt.lieferzeit_tage. Empty = no date."
                 },
                 "mt_legal_lowest_price": {
                     "label": "Lowest price of the last 30 days for strike-through prices",
@@ -931,6 +931,24 @@
                 "mt_legal_withdrawal_page": {
                     "label": "Page “Withdraw from contract”",
                     "info": "Linked in the footer. The page should contain the withdrawal form or function. The order button is labeled by Shopify checkout, not by the theme."
+                }
+            }
+        },
+        "mt_cart": {
+            "name": "Cart and checkout",
+            "help": "Cart and checkout steps",
+            "settings": {
+                "mt_cart_bar": {
+                    "label": "Fixed checkout bar in the cart on mobile"
+                }
+            }
+        },
+        "mt_content": {
+            "name": "Content pages",
+            "help": "Long texts such as About us or FAQ",
+            "settings": {
+                "mt_content_toc": {
+                    "label": "“On this page” list for long texts"
                 }
             }
         },
@@ -1009,10 +1027,6 @@
                         "label": "Floating bottom left"
                     }
                 },
-                "mt_notification_proxy_path": {
-                    "label": "App proxy path",
-                    "info": "Must match the path set in the MichaThemeV5 app. Only paths starting with /apps/, /a/, /community/ or /tools/ are allowed."
-                },
                 "mt_notification_limit": {
                     "label": "Number in the panel",
                     "info": "How many current messages the bell shows. All others (up to 30) are listed under \"Show all\"."
@@ -1050,6 +1064,10 @@
                     "options__10": {
                         "label": "News"
                     }
+                },
+                "mt_notification_proxy_path": {
+                    "label": "App proxy path",
+                    "info": "Must match the path set in the MichaThemeV5 app. Only paths starting with /apps/, /a/, /community/ or /tools/ are allowed."
                 }
             }
         },
@@ -1063,24 +1081,6 @@
                 }
             }
         },
-        "expert": "Expert",
-        "mt_cart": {
-            "name": "Cart and checkout",
-            "help": "Cart and checkout steps",
-            "settings": {
-                "mt_cart_bar": {
-                    "label": "Fixed checkout bar in the cart on mobile"
-                }
-            }
-        },
-        "mt_content": {
-            "name": "Content pages",
-            "help": "Long texts such as About us or FAQ",
-            "settings": {
-                "mt_content_toc": {
-                    "label": "“On this page” list for long texts"
-                }
-            }
-        }
+        "expert": "Expert"
     }
 }
