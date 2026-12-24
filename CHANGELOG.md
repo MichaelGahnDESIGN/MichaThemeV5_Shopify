@@ -1,5 +1,10 @@
 # Änderungen
 
+## [2.5.17] - 2026-12-24
+
+- Lizenzhinweise: Das Theme steht unter dem MGD-Lizenzvertrag (Datei `LICENSE`, Verweis im README). Kostenlose Nutzung bleibt möglich.
+- Aussehen und Funktionen gleich.
+
 ## [2.5.16] - 2026-12-16
 
 - Theme wird jetzt 1:1 aus der gemeinsamen Pro-Basis gebaut: Beschriftungen im Theme-Editor wie bei den anderen Plattformen, Grund-CSS auf aktuellem Stand (Rückfall-Werte für eigene Link- und Ankündigungsfarben, Bildfläche als Variable). Aussehen gleich.
