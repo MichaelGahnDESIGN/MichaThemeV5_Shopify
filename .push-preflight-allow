@@ -1,0 +1,4 @@
+# reason: Testwert im Unit-Test, kein Zugang
+michatheme-v5-app/tests/admin-recommendations.test.mjs:^const apiKey = 'test-api-key';$
+# reason: Testwert im Unit-Test, kein Zugang
+michatheme-v5-app/tests/signatures.test.mjs:^const apiKey = 'test-api-key';$
